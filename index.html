@@ -158,8 +158,8 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
       <div class="pv-pages" aria-label="Daily forecast values. Swipe sideways to advance."></div>
     </div>
     <footer class="pv-footer"><div class="pv-footer-top"><span>Swipe to the next day</span><span class="pv-page-status" aria-live="polite"></span></div></footer>
-    <details class="pv-options"><summary>Forecast options</summary><div class="pv-option-controls"><div role="group" aria-label="Time zone"><button type="button" data-timezone="local" aria-pressed="true">Local</button><button type="button" data-timezone="utc" aria-pressed="false">UTC</button></div><div role="group" aria-label="Wind units"><button type="button" data-wind-unit="kt" aria-pressed="true">knots</button><button type="button" data-wind-unit="ms" aria-pressed="false">m/s</button></div><label class="pv-peak-control">Period estimate<select class="pv-peak-factor" aria-label="Mean to peak period factor"><option value="1.2">Mean × 1.2</option><option value="1.3">Mean × 1.3</option><option value="1.4" selected>Mean × 1.4</option><option value="1.5">Mean × 1.5</option></select></label><button type="button" class="pv-add-tide">Add tide file</button></div><p class="pv-cycle"></p><p>Sunrise uses the standard solar horizon; dusk is the end of civil twilight. Shading follows these solar transitions, independently of forecast steps. Tap any six-hourly compass for the full wave components. Compasses show the primary swell (teal), wind sea (coral) and secondary swell (muted violet). Each arrow starts at a point showing Period and direction FROM on a fixed 0–25 s scale. Solid tapered arrow width increases with offshore Hs on a shared forecast scale; small systems retain a visible minimum width. A + marker at the rim means the Period exceeds 25 s; the popup retains the full value. Component Period values are approximate: source mean periods (Tm01) are multiplied by the selected factor (default 1.4). This depends on spectrum shape and does not reconstruct the true peak. A supplied component peak period is used directly. The main forecast Period row keeps the original total-wave peak period. Arrows show wave travel. The shore line uses the forecast beach orientation. Each compass samples the first available forecast record in a six-hour interval; other rows retain every forecast time. Missing components remain unavailable. Component values come from the downloaded partition fields, including Copernicus IBI when selected in the downloader. Wave and tide shading share midnight-to-midnight day boundaries. Beach Hs is an estimate. Water temperature is a surface-skin proxy. Tides are model-relative, exclude storm surge and use a fixed −2 to +2 m axis.</p></details>
-  <dialog class="pv-compass-dialog" aria-labelledby="pv-compass-title"><div class="pv-compass-dialog-head"><div><strong id="pv-compass-title">Wave components</strong><div class="pv-compass-dialog-date"></div></div><button type="button" class="pv-compass-close" aria-label="Close wave components">×</button></div><div class="pv-compass-detail-chart"></div><div class="pv-compass-detail-legend"><span><i></i>Beach orientation</span><span>Arrows show travel</span></div><div class="pv-partition-list"></div><p class="pv-compass-detail-caption">Points show Period and direction from. Arrow width indicates wave height. <span class="pv-peak-explanation"></span></p></dialog>
+    <details class="pv-options"><summary>Forecast options</summary><div class="pv-option-controls"><div role="group" aria-label="Time zone"><button type="button" data-timezone="local" aria-pressed="true">Local</button><button type="button" data-timezone="utc" aria-pressed="false">UTC</button></div><div role="group" aria-label="Wind units"><button type="button" data-wind-unit="kt" aria-pressed="true">knots</button><button type="button" data-wind-unit="ms" aria-pressed="false">m/s</button></div><label class="pv-peak-control">Period estimate<select class="pv-peak-factor" aria-label="Mean to peak period factor"><option value="1.2">Mean × 1.2</option><option value="1.3">Mean × 1.3</option><option value="1.4" selected>Mean × 1.4</option><option value="1.5">Mean × 1.5</option></select></label><button type="button" class="pv-add-tide">Add tide file</button></div><p class="pv-cycle"></p><p>Sunrise uses the standard solar horizon; dusk is the end of civil twilight. Shading follows these solar transitions, independently of forecast steps. Tap any six-hourly compass for the full wave components. Compasses show the primary swell (teal), wind sea (coral) and secondary swell (muted violet). Each arrow starts at a point showing Period and direction FROM on a fixed 0–25 s scale. Solid tapered arrows keep a fixed width. Length increases with offshore Hs between the minimum and maximum lengths, reaching its maximum at 0.5 m. Components below 0.05 m fade. A + marker at the rim means the Period exceeds 25 s; the popup retains the full value. Component Period values are approximate: source mean periods (Tm01) are multiplied by the selected factor (default 1.4). This depends on spectrum shape and does not reconstruct the true peak. A supplied component peak period is used directly. The main forecast Period row keeps the original total-wave peak period. Arrows show wave travel. The shore line uses the forecast beach orientation. Each compass samples the first available forecast record in a six-hour interval; other rows retain every forecast time. Missing components remain unavailable. Component values come from the downloaded partition fields, including Copernicus IBI when selected in the downloader. Wave and tide shading share midnight-to-midnight day boundaries. Beach Hs is an estimate. Water temperature is a surface-skin proxy. Tides are model-relative, exclude storm surge and use a fixed −2 to +2 m axis.</p></details>
+  <dialog class="pv-compass-dialog" aria-labelledby="pv-compass-title"><div class="pv-compass-dialog-head"><div><strong id="pv-compass-title">Wave components</strong><div class="pv-compass-dialog-date"></div></div><button type="button" class="pv-compass-close" aria-label="Close wave components">×</button></div><div class="pv-compass-detail-chart"></div><div class="pv-compass-detail-legend"><span><i></i>Beach orientation</span></div><div class="pv-partition-list"></div><p class="pv-compass-detail-caption"><span class="pv-peak-explanation"></span></p></dialog>
   </article>
 </div>
 <script>
@@ -429,7 +429,8 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
   }
   const compassVector=b=>({x:Math.sin(b*Math.PI/180),y:-Math.cos(b*Math.PI/180)});
   const compassPeriodMax=25;
-  let compassHeightReference=1,detailSelection=null;
+  const compassArrowSettings={minLength:8,maxLength:32,cutoffM:.05,referenceM:.5,fadePower:1.5,widthScale:1.5};
+  let detailSelection=null;
   const compassDialog=root.querySelector('.pv-compass-dialog');
   function layoutCompass(model){
     const {w,h,u,row,detail}=model,cx=w/2,cy=h/2,ring=Math.max(1,Math.min(w/2-6*u,h/2-7*u));
@@ -438,9 +439,13 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
       const direction=compassVector(c.from),travel=compassVector(c.from+180);
       const plottedPeriod=Math.min(compassPeriodMax,c.period),overflow=c.period>compassPeriodMax;
       const x=cx+direction.x*ring*plottedPeriod/compassPeriodMax,y=cy+direction.y*ring*plottedPeriod/compassPeriodMax;
-      const relative=Math.sqrt(Math.min(1,c.hs/compassHeightReference));
-      const arrow=ring*.70,arrowWidth=Math.min(ring*.22,.9*u+ring*.14*relative);
-      return [{...c,i,x,y,ax:x,ay:y,plottedPeriod,overflow,radius:(detail?3.3:2.1)*u,travel,arrow,arrowWidth}];
+      const settings=compassArrowSettings,scale=detail?3.5:1;
+      const maxLength=Math.min(settings.maxLength*scale,ring*.90),minLength=Math.min(settings.minLength*scale,maxLength);
+      const fraction=Math.max(0,Math.min(1,(c.hs-settings.cutoffM)/(settings.referenceM-settings.cutoffM)));
+      const arrow=minLength+(maxLength-minLength)*fraction;
+      const alpha=c.hs<settings.cutoffM?Math.pow(c.hs/settings.cutoffM,settings.fadePower):1;
+      const arrowWidth=Math.min(ring*.18,(detail?7:2.6)*settings.widthScale);
+      return [{...c,i,x,y,ax:x,ay:y,plottedPeriod,overflow,radius:(detail?3.3:2.1)*u,travel,arrow,arrowWidth,alpha,minLength,maxLength}];
     });
     return {cx,cy,ring,nodes};
   }
@@ -460,7 +465,7 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
           score+=overlap*10;if(overlap>0)blocked=true;
           for(const t of [0,.1,.2,.3,.4,.5,.6,.68,.7,.8,.9,1]){
             const sx=p.x+p.travel.x*p.arrow*t,sy=p.y+p.travel.y*p.arrow*t;
-            const spread=p.arrowWidth*(t<.68?.14+.30*t/.68:.90*(1-t)/.32)+2*u;
+            const spread=p.arrowWidth*(t<.68?.28+.16*t/.68:.90*(1-t)/.32)+2*u;
             const ax=Math.max(0,Math.abs(sx-x)-bw/2),ay=Math.max(0,Math.abs(sy-y)-bh/2);
             if(Math.hypot(ax,ay)<spread){score+=20;blocked=true;break;}
           }
@@ -492,19 +497,20 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
     for(const period of ticks)graphic+=`<circle class="pv-period-ring" data-period="${period}" cx="${cx}" cy="${cy}" r="${ring*period/periodMax}" fill="none" stroke="#c3d6d3" stroke-width="${(detail?.7:.55)*u}"/>`;
     graphic+=`<circle cx="${cx}" cy="${cy}" r="${1.3*u}" fill="#7895a3"/>`;
     // Arrows start at the Period/bearing point and point in the travel
-    // direction. Width indicates Hs on one shared forecast scale.
-    const ordered=[...nodes].sort((a,b)=>[1,2,0][a.i]-[1,2,0][b.i]);
+    // direction. Length indicates Hs; sub-threshold systems fade.
+    // Paint primary first, secondary next, and wind sea on top.
+    const ordered=[...nodes].sort((a,b)=>[0,2,1][a.i]-[0,2,1][b.i]);
     const origins=[];
     for(const p of ordered){
       const c=componentColours[p.i],L=p.arrow,W=p.arrowWidth;
-      const path=`M0 ${-W*.14} Q${L*.38} ${-W*.25} ${L*.68} ${-W*.44} L${L*.68} ${-W*.90} L${L} 0 L${L*.68} ${W*.90} L${L*.68} ${W*.44} Q${L*.38} ${W*.25} 0 ${W*.14}Z`;
-      graphic+=`<g class="pv-component" data-component="${componentKeys[p.i]}" data-hs="${p.hs}" data-radius="${p.radius}" data-x="${p.x}" data-y="${p.y}" data-from="${p.from}" data-period="${p.period}" data-plotted-period="${p.plottedPeriod}" data-overflow="${p.overflow}" data-arrow-length="${p.arrow}" data-arrow-width="${p.arrowWidth}" data-mean-period="${p.meanPeriod??''}" data-peak-estimated="${p.periodEstimated}" data-anchor-x="${p.ax}" data-anchor-y="${p.ay}">`;
-      graphic+=`<path class="pv-component-arrow" transform="translate(${p.x} ${p.y}) rotate(${p.from+90})" d="${path}" fill="${c}" stroke="none"/>`;
+      const path=`M0 ${-W*.28} Q${L*.38} ${-W*.34} ${L*.68} ${-W*.44} L${L*.68} ${-W*.90} L${L} 0 L${L*.68} ${W*.90} L${L*.68} ${W*.44} Q${L*.38} ${W*.34} 0 ${W*.28}Z`;
+      graphic+=`<g class="pv-component" data-component="${componentKeys[p.i]}" data-hs="${p.hs}" data-radius="${p.radius}" data-x="${p.x}" data-y="${p.y}" data-from="${p.from}" data-period="${p.period}" data-plotted-period="${p.plottedPeriod}" data-overflow="${p.overflow}" data-arrow-length="${p.arrow}" data-arrow-width="${p.arrowWidth}" data-opacity="${p.alpha}" data-min-length="${p.minLength}" data-max-length="${p.maxLength}" data-mean-period="${p.meanPeriod??''}" data-peak-estimated="${p.periodEstimated}" data-anchor-x="${p.ax}" data-anchor-y="${p.ay}">`;
+      graphic+=`<path class="pv-component-arrow" transform="translate(${p.x} ${p.y}) rotate(${p.from+90})" d="${path}" fill="${c}" stroke="none" opacity="${p.alpha}"/>`;
       if(p.overflow){
         const a=(detail?3.5:2.5)*u,b=u;
-        origins.push(`<path class="pv-period-overflow pv-component-origin" data-component="${componentKeys[p.i]}" d="M${p.x-b} ${p.y-a}h${2*b}v${a-b}h${a-b}v${2*b}h${b-a}v${a-b}h${-2*b}v${b-a}h${b-a}v${-2*b}h${a-b}Z" fill="${c}" stroke="none"/>`);
+        origins.push(`<path class="pv-period-overflow pv-component-origin" data-component="${componentKeys[p.i]}" d="M${p.x-b} ${p.y-a}h${2*b}v${a-b}h${a-b}v${2*b}h${b-a}v${a-b}h${-2*b}v${b-a}h${b-a}v${-2*b}h${a-b}Z" fill="${c}" stroke="none" opacity="${p.alpha}"/>`);
       }else{
-        origins.push(`<circle class="pv-component-origin" data-component="${componentKeys[p.i]}" cx="${p.x}" cy="${p.y}" r="${p.radius}" fill="${c}" stroke="none"/>`);
+        origins.push(`<circle class="pv-component-origin" data-component="${componentKeys[p.i]}" cx="${p.x}" cy="${p.y}" r="${p.radius}" fill="${c}" stroke="none" opacity="${p.alpha}"/>`);
       }
       graphic+='</g>';
     }
@@ -516,7 +522,7 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
     if(!detail)graphic+=`<path d="M${w-13*u} ${h-5*u}h8v-8m-8 8 8-8" fill="none" stroke="#607e91" stroke-width="${1.3*u}" opacity=".65"/>`;
     const summary=componentSummary(row);
     if(!detail)node.setAttribute('aria-label',`${timeOf(row.t)} wave components. ${summary}. Tap to enlarge.`);
-    node.innerHTML=`<svg viewBox="0 0 ${w} ${h}" role="img" data-time="${row.t}" data-period-max="${periodMax}" data-height-encoding="arrow-width" data-height-reference="${compassHeightReference}" data-coast="${payload.coast??''}" aria-label="${timeOf(row.t)} six-hourly snapshot. ${summary}. Origin points show Period on a fixed 25 second scale. Arrow width indicates Hs; arrows show wave travel. Plus markers show periods above 25 seconds. ${payload.coast===null?'Beach orientation unavailable.':`Beach faces ${payload.coast} degrees.`}">${graphic}</svg>`;
+    node.innerHTML=`<svg viewBox="0 0 ${w} ${h}" role="img" data-time="${row.t}" data-period-max="${periodMax}" data-height-encoding="arrow-length" data-height-reference="${compassArrowSettings.referenceM}" data-full-opacity-hs="${compassArrowSettings.cutoffM}" data-coast="${payload.coast??''}" aria-label="${timeOf(row.t)} six-hourly snapshot. ${summary}. Origin points show Period on a fixed 25 second scale. Arrow length indicates Hs; arrows below five centimetres fade. Plus markers show periods above 25 seconds. ${payload.coast===null?'Beach orientation unavailable.':`Beach faces ${payload.coast} degrees.`}">${graphic}</svg>`;
   }
   function drawDetailCompass(){
     if(!compassDialog.open||!detailSelection)return;
@@ -530,9 +536,6 @@ body{background:#edf3f7;font-family:'Segoe UI',Arial,sans-serif}
       if(node.clientWidth&&node.clientHeight)models.push({node,day:days[i],index,row:days[i].rows[Number(node.dataset.sourceIndex)],w:node.clientWidth,h:node.clientHeight,u:uiUnit});
     }));
     if(!models.length)return;
-    const complete=payload.forecast.flatMap(row=>row.components.filter(c=>c.hs!==null&&c.hs>0&&c.period!==null&&c.from!==null));
-    // Match the 1 m preview reference in calm seas; keep larger swells distinct.
-    compassHeightReference=Math.max(1,...complete.map(c=>c.hs));
     models.forEach(model=>renderCompass(model,layoutCompass(model)));
     drawDetailCompass();
   }
