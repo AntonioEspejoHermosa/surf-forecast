@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+_site/
+*.pending
+.env
+.copernicusmarine/
+*credentials*

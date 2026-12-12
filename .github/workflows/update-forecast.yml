@@ -1,0 +1,92 @@
+name: Update forecast and website
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+      timezone: Europe/Madrid
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - ecmwf_surf_forecast.json
+      - forecast/**
+      - .github/workflows/update-forecast.yml
+
+# Serialize downloads/publication; never overwrite another run's files.
+concurrency:
+  group: surf-forecast-publication
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      pages: read
+    env:
+      MPLBACKEND: Agg
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: forecast/requirements.txt
+      - name: Install forecast dependencies
+        if: github.event_name != 'push'
+        run: python -m pip install -r forecast/requirements.txt
+      - name: Check publication safeguards
+        run: python -m unittest discover -s forecast -p 'test_*.py'
+      - name: Download and validate forecast with tides
+        if: github.event_name != 'push'
+        env:
+          COPERNICUSMARINE_SERVICE_USERNAME: ${{ secrets.COPERNICUSMARINE_SERVICE_USERNAME }}
+          COPERNICUSMARINE_SERVICE_PASSWORD: ${{ secrets.COPERNICUSMARINE_SERVICE_PASSWORD }}
+        run: python forecast/update_forecast.py
+      - name: Save updated forecast
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- ecmwf_surf_forecast.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily surf forecast"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Prepare public website files
+        run: python forecast/update_forecast.py --publish-existing
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy forecast website
+        id: deployment
+        uses: actions/deploy-pages@v4

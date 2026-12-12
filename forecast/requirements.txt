@@ -1,0 +1,11 @@
+# Python 3.12. Keep NumPy/SciPy compatible with the cached TPXO9 predictor.
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.9
+setuptools==80.9.0
+pyTMD==2.0.8
+copernicusmarine==2.5.2
+ecmwf-opendata==0.3.35
+eccodes==2.50.1
+xarray==2025.3.1
+pandas==2.3.0
