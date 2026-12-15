@@ -6,6 +6,8 @@ GitHub Actions downloads and publishes the forecast daily at **06:00 Europe/Madr
 
 Waves and the two swell partitions plus wind sea come from **Copernicus Marine IBI**; wind and weather from **ECMWF Open Data (CC BY 4.0)**; tides use the cached **TPXO9** constituents for the configured location. The existing display and compass settings are unchanged.
 
+Beach Hs is calculated from the **primary swell only**, using its supplied height, mean period and FROM direction. Secondary swell and wind sea remain visible in the compasses but do not contribute to Beach Hs. Component periods are displayed as supplied by the model, without a mean-to-peak multiplier; the main Period row retains the supplied total-wave peak period.
+
 ## Automatic updates
 
 The workflow is `.github/workflows/update-forecast.yml`. It downloads into a temporary folder, checks forecast freshness, partitions, location and tides, commits only `ecmwf_surf_forecast.json`, then deploys the website. A failed download leaves the last published forecast online. Check the cycle date displayed on the forecast.

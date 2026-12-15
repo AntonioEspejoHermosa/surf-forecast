@@ -358,7 +358,8 @@ def dispersion(period, depth):
 def breaking_height(hs, tp, wave_from):
     """Simple plane-beach shoaling/refraction to H=gamma*depth, in metres.
 
-    Assumes a single representative wave at Tp, parallel isobaths and no
+    Uses the supplied representative period without a peak-period conversion.
+    Assumes a single representative wave, parallel isobaths and no
     sheltering/diffraction/reef friction. Not a site-calibrated surf forecast.
     """
     hs, tp, wave_from = number(hs), number(tp), number(wave_from)
@@ -502,11 +503,19 @@ def add_surf_metrics(row):
 
     hs, tp, wave_dir = (number(row.get(k)) for k in
                         ("hs_m", "tp_s", "wave_direction_from_deg"))
-    hsb = breaking_height(hs, tp, wave_dir)
+    # Beach Hs represents the primary swell only. Total waves remain the
+    # source for offshore Hs, total-wave period, energy and power.
+    primary = (row.get("wave_components") or {}).get("primary_swell") or {}
+    primary_hs = number(primary.get("hs_m"))
+    primary_period = number(primary.get("mean_period_s"))
+    primary_direction = number(primary.get("direction_from_deg"))
+    # A calm partition can legitimately have no period or direction.
+    hsb = (0.0 if primary_hs == 0 else
+           breaking_height(primary_hs, primary_period, primary_direction))
     row["breaking_hs_m"] = round(hsb, 2) if hsb is not None else None
     row["surf_height_class"] = height_class(hsb)
-    row["wave_exposed"] = (abs(angle_diff(wave_dir, COAST_FACING_FROM_DEG)) < 90
-                           if wave_dir is not None else None)
+    row["wave_exposed"] = (abs(angle_diff(primary_direction, COAST_FACING_FROM_DEG)) < 90
+                           if primary_direction is not None else None)
     row["wave_energy_kj_m2"] = round(RHO * G * hs * hs / 16 / 1000, 2) if hs is not None and hs >= 0 else None
     # Te is not available: this deliberately uses an approximate Te = 0.9 Tp.
     row["wave_power_kw_m"] = (round(RHO * G**2 * hs**2 * (0.9 * tp) / (64 * math.pi) / 1000, 2)
@@ -1338,9 +1347,11 @@ def main():
     result["surf_model"] = {
         "coast_facing_from_deg": COAST_FACING_FROM_DEG,
         "breaking_method": "PRELIMINARY: linear shoaling + Snell refraction; Hbreak=gamma*depth",
+        "breaking_wave_component": "primary_swell",
+        "breaking_period": "Primary-swell mean_period_s as supplied; no peak-period conversion",
         "reference_status": "Merrifield et al. 2004 formula NOT verified or implemented",
         "breaking_gamma": BREAKER_GAMMA,
-        "limitations": "No measured nearshore bathymetry, sheltering, reef effects, tides or separate swell partitions. Do not use for safety decisions.",
+        "limitations": "No measured nearshore bathymetry, sheltering, reef effects or tidal-depth correction. Beach Hs excludes secondary swell and wind sea. Do not use for safety decisions.",
         "wave_direction_convention": ("FROM (nautical/meteorological); native Copernicus IBI CF-decoded direction (no rotation)"
                                       if result.get("wave_source_metadata", {}).get("retrieval_source") == "copernicus"
                                       else "FROM (nautical/meteorological); native ECMWF GRIB2 mwd (no rotation)"),
