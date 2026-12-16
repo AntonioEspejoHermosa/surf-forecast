@@ -1,6 +1,6 @@
 {
   "source": "Copernicus Marine IBI waves + ECMWF IFS 0.1 degree meteorology",
-  "cycle_utc": "2026-12-15T12:00:00Z",
+  "cycle_utc": "2026-12-16T00:00:00Z",
   "requested_point": {
     "latitude": 43.4611,
     "longitude": -3.9253
@@ -229,283 +229,11 @@
   "wave_direction_conversion": "Copernicus Marine IBI native FROM (no rotation)",
   "forecast": [
     {
-      "time_utc": "2026-12-15T12:00:00Z",
-      "lead_hours": 0,
-      "hs_m": 2.17,
-      "tp_s": 20.0,
-      "wave_direction_from_deg": 305.17,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 1.73,
-          "mean_period_s": 19.32,
-          "direction_from_deg": 302.41
-        },
-        "secondary_swell": {
-          "hs_m": 1.31,
-          "mean_period_s": 8.77,
-          "direction_from_deg": 309.98
-        },
-        "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 104.98
-        }
-      },
-      "wind_speed_ms": 1.146,
-      "wind_direction_from_deg": 140.85,
-      "cloud_cover_pct": 1.6,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": null,
-      "air_temperature_c": 13.8,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 2.54,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 2.96,
-      "wave_power_kw_m": 41.58,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 160.85,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 2.23,
-      "wind_quality": "Glassy",
-      "wind_acceptable": true,
-      "weather_icon": "\u2600\ufe0f",
-      "weather_label": "Clear",
-      "weather_code": "clear",
-      "surf_quality": "Glassy",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Glassy",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": -0.843
-    },
-    {
-      "time_utc": "2026-12-15T15:00:00Z",
-      "lead_hours": 3,
-      "hs_m": 2.58,
-      "tp_s": 18.69,
-      "wave_direction_from_deg": 304.47,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 2.36,
-          "mean_period_s": 13.67,
-          "direction_from_deg": 306.41
-        },
-        "secondary_swell": {
-          "hs_m": 1.01,
-          "mean_period_s": 20.03,
-          "direction_from_deg": 291.75
-        },
-        "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 61.48
-        }
-      },
-      "wind_speed_ms": 2.486,
-      "wind_direction_from_deg": 77.44,
-      "cloud_cover_pct": 3.1,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 14.2,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.93,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 4.18,
-      "wave_power_kw_m": 54.93,
-      "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 97.44,
-      "wind_limit_kt": 18.31,
-      "wind_glassy_limit_kt": 5.33,
-      "wind_blown_limit_kt": 29.98,
-      "wind_speed_kt": 4.83,
-      "wind_quality": "Glassy",
-      "wind_acceptable": true,
-      "weather_icon": "\u2600\ufe0f",
-      "weather_label": "Clear",
-      "weather_code": "clear",
-      "surf_quality": "Glassy",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Glassy",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": -0.707
-    },
-    {
-      "time_utc": "2026-12-15T18:00:00Z",
-      "lead_hours": 6,
-      "hs_m": 2.84,
-      "tp_s": 17.42,
-      "wave_direction_from_deg": 304.49,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 2.84,
-          "mean_period_s": 14.13,
-          "direction_from_deg": 304.48
-        },
-        "secondary_swell": {
-          "hs_m": 0.05,
-          "mean_period_s": 2.78,
-          "direction_from_deg": 62.24
-        },
-        "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 137.68
-        }
-      },
-      "wind_speed_ms": 3.138,
-      "wind_direction_from_deg": 153.42,
-      "cloud_cover_pct": 0.0,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.8,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 3.42,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 5.07,
-      "wave_power_kw_m": 62.04,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 173.42,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 6.1,
-      "wind_quality": "Glassy",
-      "wind_acceptable": true,
-      "weather_icon": "\u2600\ufe0f",
-      "weather_label": "Clear",
-      "weather_code": "clear",
-      "surf_quality": "Glassy",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Glassy",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": 0.635
-    },
-    {
-      "time_utc": "2026-12-15T21:00:00Z",
-      "lead_hours": 9,
-      "hs_m": 2.9,
-      "tp_s": 16.3,
-      "wave_direction_from_deg": 304.39,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 2.89,
-          "mean_period_s": 13.67,
-          "direction_from_deg": 304.35
-        },
-        "secondary_swell": {
-          "hs_m": 0.08,
-          "mean_period_s": 2.86,
-          "direction_from_deg": 59.43
-        },
-        "wind_sea": {
-          "hs_m": 0.02,
-          "mean_period_s": 1.48,
-          "direction_from_deg": 167.46
-        }
-      },
-      "wind_speed_ms": 3.623,
-      "wind_direction_from_deg": 168.78,
-      "cloud_cover_pct": 7.8,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 10.7,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 3.43,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 5.29,
-      "wave_power_kw_m": 60.53,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 171.22,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 7.04,
-      "wind_quality": "Offshore breeze",
-      "wind_acceptable": true,
-      "weather_icon": "\u2600\ufe0f",
-      "weather_label": "Clear",
-      "weather_code": "clear",
-      "surf_quality": "Offshore breeze",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Offshore breeze",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": 0.613
-    },
-    {
       "time_utc": "2026-12-16T00:00:00Z",
-      "lead_hours": 12,
+      "lead_hours": 0,
       "hs_m": 2.79,
       "tp_s": 15.58,
-      "wave_direction_from_deg": 304.19,
+      "wave_direction_from_deg": 304.17,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -517,39 +245,39 @@
       "wave_components": {
         "primary_swell": {
           "hs_m": 2.79,
-          "mean_period_s": 13.15,
-          "direction_from_deg": 304.12
+          "mean_period_s": 13.14,
+          "direction_from_deg": 304.11
         },
         "secondary_swell": {
-          "hs_m": 0.1,
-          "mean_period_s": 2.89,
-          "direction_from_deg": 59.03
+          "hs_m": 0.11,
+          "mean_period_s": 2.95,
+          "direction_from_deg": 59.97
         },
         "wind_sea": {
           "hs_m": 0.02,
           "mean_period_s": 1.47,
-          "direction_from_deg": 163.23
+          "direction_from_deg": 172.34
         }
       },
-      "wind_speed_ms": 3.247,
-      "wind_direction_from_deg": 164.62,
-      "cloud_cover_pct": 17.2,
+      "wind_speed_ms": 3.025,
+      "wind_direction_from_deg": 181.98,
+      "cloud_cover_pct": 7.8,
       "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 10.6,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
+      "rain_mm_interval": null,
+      "air_temperature_c": 11.7,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
       "breaking_hs_m": 3.28,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
       "wave_energy_kj_m2": 4.89,
       "wave_power_kw_m": 53.55,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 175.38,
+      "wind_deviation_deg": 158.02,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 6.31,
+      "wind_speed_kt": 5.88,
       "wind_quality": "Glassy",
       "wind_acceptable": true,
       "weather_icon": "\u2600\ufe0f",
@@ -570,10 +298,10 @@
     },
     {
       "time_utc": "2026-12-16T03:00:00Z",
-      "lead_hours": 15,
+      "lead_hours": 3,
       "hs_m": 2.63,
       "tp_s": 14.82,
-      "wave_direction_from_deg": 303.71,
+      "wave_direction_from_deg": 303.7,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -584,40 +312,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.63,
+          "hs_m": 2.62,
           "mean_period_s": 12.66,
-          "direction_from_deg": 303.65
+          "direction_from_deg": 303.63
         },
         "secondary_swell": {
-          "hs_m": 0.09,
-          "mean_period_s": 2.94,
-          "direction_from_deg": 59.92
+          "hs_m": 0.1,
+          "mean_period_s": 3.04,
+          "direction_from_deg": 60.79
         },
         "wind_sea": {
-          "hs_m": 0.07,
+          "hs_m": 0.08,
           "mean_period_s": 1.43,
-          "direction_from_deg": 198.42
+          "direction_from_deg": 196.32
         }
       },
-      "wind_speed_ms": 6.769,
-      "wind_direction_from_deg": 196.04,
+      "wind_speed_ms": 7.061,
+      "wind_direction_from_deg": 198.88,
       "cloud_cover_pct": 0.0,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.0,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 3.08,
+      "air_temperature_c": 11.9,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 3.07,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
       "wave_energy_kj_m2": 4.35,
       "wave_power_kw_m": 45.26,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 143.96,
+      "wind_deviation_deg": 141.12,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 13.16,
+      "wind_speed_kt": 13.73,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2600\ufe0f",
@@ -638,10 +366,10 @@
     },
     {
       "time_utc": "2026-12-16T06:00:00Z",
-      "lead_hours": 18,
+      "lead_hours": 6,
       "hs_m": 2.56,
       "tp_s": 14.42,
-      "wave_direction_from_deg": 303.78,
+      "wave_direction_from_deg": 303.62,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -653,39 +381,39 @@
       "wave_components": {
         "primary_swell": {
           "hs_m": 2.55,
-          "mean_period_s": 12.36,
-          "direction_from_deg": 303.85
+          "mean_period_s": 12.37,
+          "direction_from_deg": 303.81
         },
         "secondary_swell": {
-          "hs_m": 0.06,
-          "mean_period_s": 2.95,
-          "direction_from_deg": 64.7
+          "hs_m": 0.07,
+          "mean_period_s": 3.16,
+          "direction_from_deg": 63.12
         },
         "wind_sea": {
-          "hs_m": 0.17,
-          "mean_period_s": 1.57,
-          "direction_from_deg": 203.1
+          "hs_m": 0.21,
+          "mean_period_s": 1.75,
+          "direction_from_deg": 203.32
         }
       },
-      "wind_speed_ms": 5.699,
-      "wind_direction_from_deg": 208.02,
-      "cloud_cover_pct": 12.5,
+      "wind_speed_ms": 5.574,
+      "wind_direction_from_deg": 208.51,
+      "cloud_cover_pct": 6.2,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 11.0,
-      "sea_surface_skin_temperature_c": 14.4,
-      "water_temperature_c": 14.4,
+      "air_temperature_c": 11.1,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
       "breaking_hs_m": 2.98,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
       "wave_energy_kj_m2": 4.12,
       "wave_power_kw_m": 41.73,
       "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 131.98,
-      "wind_limit_kt": 29.06,
-      "wind_glassy_limit_kt": 6.87,
-      "wind_blown_limit_kt": 39.19,
-      "wind_speed_kt": 11.08,
+      "wind_deviation_deg": 131.49,
+      "wind_limit_kt": 28.91,
+      "wind_glassy_limit_kt": 6.84,
+      "wind_blown_limit_kt": 39.06,
+      "wind_speed_kt": 10.83,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2600\ufe0f",
@@ -706,10 +434,10 @@
     },
     {
       "time_utc": "2026-12-16T09:00:00Z",
-      "lead_hours": 21,
-      "hs_m": 2.51,
-      "tp_s": 14.22,
-      "wave_direction_from_deg": 304.5,
+      "lead_hours": 9,
+      "hs_m": 2.52,
+      "tp_s": 14.25,
+      "wave_direction_from_deg": 304.43,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -720,40 +448,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.5,
+          "hs_m": 2.51,
           "mean_period_s": 12.07,
-          "direction_from_deg": 304.83
+          "direction_from_deg": 304.8
         },
         "secondary_swell": {
           "hs_m": 0.05,
           "mean_period_s": 3.24,
-          "direction_from_deg": 62.25
+          "direction_from_deg": 63.06
         },
         "wind_sea": {
-          "hs_m": 0.27,
-          "mean_period_s": 1.79,
-          "direction_from_deg": 182.51
+          "hs_m": 0.26,
+          "mean_period_s": 1.82,
+          "direction_from_deg": 189.82
         }
       },
-      "wind_speed_ms": 7.265,
-      "wind_direction_from_deg": 183.46,
-      "cloud_cover_pct": 90.6,
+      "wind_speed_ms": 7.105,
+      "wind_direction_from_deg": 189.84,
+      "cloud_cover_pct": 76.6,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.4,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 2.92,
+      "air_temperature_c": 11.8,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 2.93,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.96,
-      "wave_power_kw_m": 39.56,
+      "wave_energy_kj_m2": 3.99,
+      "wave_power_kw_m": 39.96,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 156.54,
+      "wind_deviation_deg": 150.16,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 14.12,
+      "wind_speed_kt": 13.81,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -774,10 +502,10 @@
     },
     {
       "time_utc": "2026-12-16T12:00:00Z",
-      "lead_hours": 24,
-      "hs_m": 2.4,
+      "lead_hours": 12,
+      "hs_m": 2.42,
       "tp_s": 14.12,
-      "wave_direction_from_deg": 305.11,
+      "wave_direction_from_deg": 304.86,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -788,40 +516,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.4,
-          "mean_period_s": 11.82,
-          "direction_from_deg": 305.17
+          "hs_m": 2.41,
+          "mean_period_s": 11.83,
+          "direction_from_deg": 305.23
         },
         "secondary_swell": {
           "hs_m": 0.03,
-          "mean_period_s": 2.27,
-          "direction_from_deg": 157.97
+          "mean_period_s": 3.39,
+          "direction_from_deg": 62.65
         },
         "wind_sea": {
-          "hs_m": 0.13,
-          "mean_period_s": 1.62,
-          "direction_from_deg": 195.28
+          "hs_m": 0.25,
+          "mean_period_s": 1.82,
+          "direction_from_deg": 193.88
         }
       },
-      "wind_speed_ms": 7.313,
-      "wind_direction_from_deg": 195.9,
-      "cloud_cover_pct": 85.9,
+      "wind_speed_ms": 6.386,
+      "wind_direction_from_deg": 197.26,
+      "cloud_cover_pct": 75.0,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 14.7,
-      "sea_surface_skin_temperature_c": 14.8,
-      "water_temperature_c": 14.8,
-      "breaking_hs_m": 2.8,
+      "air_temperature_c": 14.4,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.82,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.62,
-      "wave_power_kw_m": 35.91,
+      "wave_energy_kj_m2": 3.68,
+      "wave_power_kw_m": 36.51,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 144.1,
+      "wind_deviation_deg": 142.74,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 14.22,
+      "wind_speed_kt": 12.41,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -842,10 +570,10 @@
     },
     {
       "time_utc": "2026-12-16T15:00:00Z",
-      "lead_hours": 27,
-      "hs_m": 2.36,
-      "tp_s": 14.0,
-      "wave_direction_from_deg": 305.14,
+      "lead_hours": 15,
+      "hs_m": 2.33,
+      "tp_s": 13.84,
+      "wave_direction_from_deg": 305.03,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -856,40 +584,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.36,
-          "mean_period_s": 11.6,
-          "direction_from_deg": 305.15
+          "hs_m": 2.32,
+          "mean_period_s": 11.55,
+          "direction_from_deg": 305.38
         },
         "secondary_swell": {
-          "hs_m": 0.02,
-          "mean_period_s": 3.37,
-          "direction_from_deg": 65.81
+          "hs_m": 0.04,
+          "mean_period_s": 3.09,
+          "direction_from_deg": 269.56
         },
         "wind_sea": {
-          "hs_m": 0.01,
-          "mean_period_s": 1.41,
-          "direction_from_deg": 238.9
+          "hs_m": 0.2,
+          "mean_period_s": 2.02,
+          "direction_from_deg": 191.08
         }
       },
-      "wind_speed_ms": 6.249,
-      "wind_direction_from_deg": 187.4,
-      "cloud_cover_pct": 98.4,
+      "wind_speed_ms": 5.331,
+      "wind_direction_from_deg": 187.13,
+      "cloud_cover_pct": 100.0,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 14.4,
+      "air_temperature_c": 14.6,
       "sea_surface_skin_temperature_c": 14.8,
       "water_temperature_c": 14.8,
-      "breaking_hs_m": 2.75,
+      "breaking_hs_m": 2.71,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.5,
-      "wave_power_kw_m": 34.43,
+      "wave_energy_kj_m2": 3.41,
+      "wave_power_kw_m": 33.18,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 152.6,
+      "wind_deviation_deg": 152.87,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 12.15,
+      "wind_speed_kt": 10.36,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -910,10 +638,10 @@
     },
     {
       "time_utc": "2026-12-16T18:00:00Z",
-      "lead_hours": 30,
-      "hs_m": 2.43,
-      "tp_s": 13.51,
-      "wave_direction_from_deg": 305.28,
+      "lead_hours": 18,
+      "hs_m": 2.3,
+      "tp_s": 13.34,
+      "wave_direction_from_deg": 305.05,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -924,48 +652,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.42,
-          "mean_period_s": 11.51,
-          "direction_from_deg": 305.28
+          "hs_m": 2.28,
+          "mean_period_s": 11.14,
+          "direction_from_deg": 305.45
         },
         "secondary_swell": {
-          "hs_m": 0.23,
-          "mean_period_s": 2.36,
-          "direction_from_deg": 304.2
+          "hs_m": 0.0,
+          "mean_period_s": 3.31,
+          "direction_from_deg": 213.72
         },
         "wind_sea": {
-          "hs_m": 0.02,
-          "mean_period_s": 1.34,
-          "direction_from_deg": 250.53
+          "hs_m": 0.32,
+          "mean_period_s": 2.34,
+          "direction_from_deg": 280.61
         }
       },
-      "wind_speed_ms": 7.175,
-      "wind_direction_from_deg": 262.31,
-      "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.868,
-      "rain_mm_interval": 5.6,
-      "air_temperature_c": 13.8,
+      "wind_speed_ms": 5.058,
+      "wind_direction_from_deg": 203.93,
+      "cloud_cover_pct": 98.4,
+      "rain_rate_mm_h": 0.604,
+      "rain_mm_interval": 1.81,
+      "air_temperature_c": 12.7,
       "sea_surface_skin_temperature_c": 14.8,
       "water_temperature_c": 14.8,
-      "breaking_hs_m": 2.8,
+      "breaking_hs_m": 2.64,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.71,
-      "wave_power_kw_m": 35.22,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 77.69,
-      "wind_limit_kt": 15.45,
-      "wind_glassy_limit_kt": 4.73,
-      "wind_blown_limit_kt": 27.59,
-      "wind_speed_kt": 13.95,
-      "wind_quality": "Choppy",
+      "wave_energy_kj_m2": 3.32,
+      "wave_power_kw_m": 31.16,
+      "wind_sector": "Offshore",
+      "wind_deviation_deg": 136.07,
+      "wind_limit_kt": 30.0,
+      "wind_glassy_limit_kt": 7.0,
+      "wind_blown_limit_kt": 40.0,
+      "wind_speed_kt": 9.83,
+      "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf27\ufe0f",
-      "weather_label": "Rain",
-      "weather_code": "rain",
-      "surf_quality": "Choppy",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "Offshore breeze",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Choppy",
+      "surf_label": "Double overhead \u00b7 Offshore breeze",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -978,10 +706,10 @@
     },
     {
       "time_utc": "2026-12-16T21:00:00Z",
-      "lead_hours": 33,
-      "hs_m": 2.47,
-      "tp_s": 13.5,
-      "wave_direction_from_deg": 306.11,
+      "lead_hours": 21,
+      "hs_m": 2.39,
+      "tp_s": 13.23,
+      "wave_direction_from_deg": 305.91,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -992,45 +720,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.47,
-          "mean_period_s": 10.66,
-          "direction_from_deg": 306.12
+          "hs_m": 2.24,
+          "mean_period_s": 11.45,
+          "direction_from_deg": 305.94
         },
         "secondary_swell": {
-          "hs_m": 0.02,
-          "mean_period_s": 1.49,
-          "direction_from_deg": 153.09
+          "hs_m": 0.85,
+          "mean_period_s": 4.23,
+          "direction_from_deg": 305.6
         },
         "wind_sea": {
           "hs_m": 0.0,
           "mean_period_s": null,
-          "direction_from_deg": 156.62
+          "direction_from_deg": 246.59
         }
       },
-      "wind_speed_ms": 3.059,
-      "wind_direction_from_deg": 254.59,
+      "wind_speed_ms": 4.532,
+      "wind_direction_from_deg": 241.18,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.044,
-      "rain_mm_interval": 3.13,
+      "rain_rate_mm_h": 0.604,
+      "rain_mm_interval": 1.81,
       "air_temperature_c": 12.6,
-      "sea_surface_skin_temperature_c": 14.8,
-      "water_temperature_c": 14.8,
-      "breaking_hs_m": 2.78,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 2.63,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.83,
-      "wave_power_kw_m": 36.37,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 85.41,
-      "wind_limit_kt": 15.8,
-      "wind_glassy_limit_kt": 4.9,
-      "wind_blown_limit_kt": 27.85,
-      "wind_speed_kt": 5.95,
+      "wave_energy_kj_m2": 3.59,
+      "wave_power_kw_m": 33.37,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 98.82,
+      "wind_limit_kt": 18.74,
+      "wind_glassy_limit_kt": 5.39,
+      "wind_blown_limit_kt": 30.35,
+      "wind_speed_kt": 8.81,
       "wind_quality": "With texture",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf27\ufe0f",
-      "weather_label": "Rain",
-      "weather_code": "rain",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
       "surf_quality": "With texture",
       "surf_suitable": true,
       "surf_label": "Double overhead \u00b7 With texture",
@@ -1046,10 +774,10 @@
     },
     {
       "time_utc": "2026-12-17T00:00:00Z",
-      "lead_hours": 36,
+      "lead_hours": 24,
       "hs_m": 2.39,
-      "tp_s": 13.36,
-      "wave_direction_from_deg": 306.53,
+      "tp_s": 13.04,
+      "wave_direction_from_deg": 306.47,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1060,108 +788,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.39,
-          "mean_period_s": 10.76,
-          "direction_from_deg": 306.52
-        },
-        "secondary_swell": {
-          "hs_m": 0.0,
-          "mean_period_s": 3.81,
-          "direction_from_deg": 79.46
-        },
-        "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 116.48
-        }
-      },
-      "wind_speed_ms": 4.202,
-      "wind_direction_from_deg": 257.88,
-      "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 0.33,
-      "rain_mm_interval": 0.99,
-      "air_temperature_c": 12.2,
-      "sea_surface_skin_temperature_c": 14.8,
-      "water_temperature_c": 14.8,
-      "breaking_hs_m": 2.72,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 3.59,
-      "wave_power_kw_m": 33.7,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 82.12,
-      "wind_limit_kt": 15.65,
-      "wind_glassy_limit_kt": 4.82,
-      "wind_blown_limit_kt": 27.74,
-      "wind_speed_kt": 8.17,
-      "wind_quality": "Choppy",
-      "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf26\ufe0f",
-      "weather_label": "Light rain",
-      "weather_code": "light_rain",
-      "surf_quality": "Choppy",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Choppy",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": -0.266
-    },
-    {
-      "time_utc": "2026-12-17T03:00:00Z",
-      "lead_hours": 39,
-      "hs_m": 2.33,
-      "tp_s": 13.1,
-      "wave_direction_from_deg": 306.18,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 2.33,
-          "mean_period_s": 10.75,
-          "direction_from_deg": 306.18
+          "hs_m": 2.38,
+          "mean_period_s": 9.6,
+          "direction_from_deg": 306.51
         },
         "secondary_swell": {
           "hs_m": 0.01,
-          "mean_period_s": 1.5,
-          "direction_from_deg": 200.43
+          "mean_period_s": 2.18,
+          "direction_from_deg": 233.39
         },
         "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 221.32
+          "hs_m": 0.09,
+          "mean_period_s": 1.61,
+          "direction_from_deg": 263.14
         }
       },
-      "wind_speed_ms": 5.451,
-      "wind_direction_from_deg": 279.2,
+      "wind_speed_ms": 5.41,
+      "wind_direction_from_deg": 273.21,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.016,
-      "rain_mm_interval": 3.05,
-      "air_temperature_c": 12.2,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 2.66,
+      "rain_rate_mm_h": 1.868,
+      "rain_mm_interval": 5.6,
+      "air_temperature_c": 12.5,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 2.61,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.41,
-      "wave_power_kw_m": 31.4,
+      "wave_energy_kj_m2": 3.59,
+      "wave_power_kw_m": 32.89,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 60.8,
-      "wind_limit_kt": 14.7,
-      "wind_glassy_limit_kt": 4.35,
-      "wind_blown_limit_kt": 27.03,
-      "wind_speed_kt": 10.6,
+      "wind_deviation_deg": 66.79,
+      "wind_limit_kt": 14.97,
+      "wind_glassy_limit_kt": 4.48,
+      "wind_blown_limit_kt": 27.23,
+      "wind_speed_kt": 10.52,
       "wind_quality": "Choppy",
       "wind_acceptable": true,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -1178,14 +838,82 @@
         "h2125": null,
         "h2530": null
       },
+      "tide_m": -0.266
+    },
+    {
+      "time_utc": "2026-12-17T03:00:00Z",
+      "lead_hours": 27,
+      "hs_m": 2.34,
+      "tp_s": 12.75,
+      "wave_direction_from_deg": 305.92,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 2.07,
+          "mean_period_s": 8.89,
+          "direction_from_deg": 303.97
+        },
+        "secondary_swell": {
+          "hs_m": 1.06,
+          "mean_period_s": 14.23,
+          "direction_from_deg": 314.59
+        },
+        "wind_sea": {
+          "hs_m": 0.22,
+          "mean_period_s": 2.05,
+          "direction_from_deg": 280.63
+        }
+      },
+      "wind_speed_ms": 5.878,
+      "wind_direction_from_deg": 288.64,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 0.906,
+      "rain_mm_interval": 2.72,
+      "air_temperature_c": 12.6,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 2.24,
+      "surf_height_class": "Overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 3.44,
+      "wave_power_kw_m": 30.83,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 51.36,
+      "wind_limit_kt": 14.28,
+      "wind_glassy_limit_kt": 4.14,
+      "wind_blown_limit_kt": 26.71,
+      "wind_speed_kt": 11.43,
+      "wind_quality": "Choppy",
+      "wind_acceptable": true,
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "Choppy",
+      "surf_suitable": true,
+      "surf_label": "Overhead \u00b7 Choppy",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
       "tide_m": -0.805
     },
     {
       "time_utc": "2026-12-17T06:00:00Z",
-      "lead_hours": 42,
+      "lead_hours": 30,
       "hs_m": 2.27,
-      "tp_s": 12.95,
-      "wave_direction_from_deg": 306.21,
+      "tp_s": 12.56,
+      "wave_direction_from_deg": 306.13,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1197,47 +925,47 @@
       "wave_components": {
         "primary_swell": {
           "hs_m": 2.27,
-          "mean_period_s": 10.74,
-          "direction_from_deg": 306.21
+          "mean_period_s": 9.41,
+          "direction_from_deg": 306.14
         },
         "secondary_swell": {
-          "hs_m": 0.02,
-          "mean_period_s": 1.5,
-          "direction_from_deg": 200.42
+          "hs_m": 0.0,
+          "mean_period_s": 3.44,
+          "direction_from_deg": 81.39
         },
         "wind_sea": {
-          "hs_m": 0.0,
-          "mean_period_s": null,
-          "direction_from_deg": 212.49
+          "hs_m": 0.07,
+          "mean_period_s": 1.47,
+          "direction_from_deg": 291.09
         }
       },
-      "wind_speed_ms": 3.988,
-      "wind_direction_from_deg": 293.93,
+      "wind_speed_ms": 5.079,
+      "wind_direction_from_deg": 291.9,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 0.742,
-      "rain_mm_interval": 2.22,
-      "air_temperature_c": 11.4,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.6,
-      "surf_height_class": "Double overhead",
+      "rain_rate_mm_h": 1.126,
+      "rain_mm_interval": 3.38,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 2.49,
+      "surf_height_class": "Overhead",
       "wave_exposed": true,
       "wave_energy_kj_m2": 3.24,
-      "wave_power_kw_m": 29.46,
+      "wave_power_kw_m": 28.58,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 46.07,
-      "wind_limit_kt": 14.05,
-      "wind_glassy_limit_kt": 4.02,
-      "wind_blown_limit_kt": 26.54,
-      "wind_speed_kt": 7.75,
+      "wind_deviation_deg": 48.1,
+      "wind_limit_kt": 14.14,
+      "wind_glassy_limit_kt": 4.07,
+      "wind_blown_limit_kt": 26.6,
+      "wind_speed_kt": 9.87,
       "wind_quality": "Choppy",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf26\ufe0f",
-      "weather_label": "Light rain",
-      "weather_code": "light_rain",
+      "weather_icon": "\ud83c\udf27\ufe0f",
+      "weather_label": "Rain",
+      "weather_code": "rain",
       "surf_quality": "Choppy",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Choppy",
+      "surf_label": "Overhead \u00b7 Choppy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1250,10 +978,10 @@
     },
     {
       "time_utc": "2026-12-17T09:00:00Z",
-      "lead_hours": 45,
-      "hs_m": 2.25,
-      "tp_s": 12.88,
-      "wave_direction_from_deg": 307.01,
+      "lead_hours": 33,
+      "hs_m": 2.24,
+      "tp_s": 12.42,
+      "wave_direction_from_deg": 307.27,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1264,48 +992,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.25,
-          "mean_period_s": 10.62,
-          "direction_from_deg": 307.0
+          "hs_m": 2.24,
+          "mean_period_s": 9.41,
+          "direction_from_deg": 307.28
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 1.5,
-          "direction_from_deg": 187.97
+          "hs_m": 0.02,
+          "mean_period_s": 1.51,
+          "direction_from_deg": 181.81
         },
         "wind_sea": {
-          "hs_m": 0.01,
-          "mean_period_s": 1.4,
-          "direction_from_deg": 224.81
+          "hs_m": 0.0,
+          "mean_period_s": null,
+          "direction_from_deg": 208.64
         }
       },
-      "wind_speed_ms": 3.013,
-      "wind_direction_from_deg": 217.39,
-      "cloud_cover_pct": 43.8,
-      "rain_rate_mm_h": 0.027,
-      "rain_mm_interval": 0.08,
-      "air_temperature_c": 11.2,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 2.58,
-      "surf_height_class": "Double overhead",
+      "wind_speed_ms": 4.506,
+      "wind_direction_from_deg": 270.54,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 0.055,
+      "rain_mm_interval": 0.16,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 2.47,
+      "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.18,
-      "wave_power_kw_m": 28.79,
-      "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 122.61,
-      "wind_limit_kt": 26.15,
-      "wind_glassy_limit_kt": 6.45,
-      "wind_blown_limit_kt": 36.7,
-      "wind_speed_kt": 5.86,
-      "wind_quality": "Glassy",
+      "wave_energy_kj_m2": 3.15,
+      "wave_power_kw_m": 27.52,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 69.46,
+      "wind_limit_kt": 15.09,
+      "wind_glassy_limit_kt": 4.54,
+      "wind_blown_limit_kt": 27.32,
+      "wind_speed_kt": 8.76,
+      "wind_quality": "Choppy",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
-      "surf_quality": "Glassy",
+      "weather_icon": "\u2601\ufe0f",
+      "weather_label": "Overcast",
+      "weather_code": "overcast",
+      "surf_quality": "Choppy",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Glassy",
+      "surf_label": "Overhead \u00b7 Choppy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1318,10 +1046,10 @@
     },
     {
       "time_utc": "2026-12-17T12:00:00Z",
-      "lead_hours": 48,
-      "hs_m": 2.21,
-      "tp_s": 13.02,
-      "wave_direction_from_deg": 307.44,
+      "lead_hours": 36,
+      "hs_m": 2.19,
+      "tp_s": 12.47,
+      "wave_direction_from_deg": 307.83,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1332,48 +1060,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.21,
-          "mean_period_s": 10.43,
-          "direction_from_deg": 307.44
+          "hs_m": 2.17,
+          "mean_period_s": 9.53,
+          "direction_from_deg": 307.42
         },
         "secondary_swell": {
-          "hs_m": 0.0,
-          "mean_period_s": 24.16,
-          "direction_from_deg": 217.24
+          "hs_m": 0.07,
+          "mean_period_s": 5.52,
+          "direction_from_deg": 178.96
         },
         "wind_sea": {
           "hs_m": 0.0,
           "mean_period_s": null,
-          "direction_from_deg": 234.62
+          "direction_from_deg": 192.13
         }
       },
-      "wind_speed_ms": 1.713,
-      "wind_direction_from_deg": 200.03,
-      "cloud_cover_pct": 21.9,
+      "wind_speed_ms": 3.14,
+      "wind_direction_from_deg": 234.37,
+      "cloud_cover_pct": 43.8,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.5,
-      "sea_surface_skin_temperature_c": 14.4,
-      "water_temperature_c": 14.4,
-      "breaking_hs_m": 2.53,
-      "surf_height_class": "Double overhead",
+      "air_temperature_c": 12.4,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.42,
+      "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.07,
-      "wave_power_kw_m": 28.08,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 139.97,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 3.33,
-      "wind_quality": "Glassy",
+      "wave_energy_kj_m2": 3.01,
+      "wave_power_kw_m": 26.41,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 105.63,
+      "wind_limit_kt": 20.86,
+      "wind_glassy_limit_kt": 5.69,
+      "wind_blown_limit_kt": 32.17,
+      "wind_speed_kt": 6.1,
+      "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
-      "weather_icon": "\u2600\ufe0f",
-      "weather_label": "Clear",
-      "weather_code": "clear",
-      "surf_quality": "Glassy",
+      "weather_icon": "\ud83c\udf24\ufe0f",
+      "weather_label": "Partly cloudy",
+      "weather_code": "partly_cloudy",
+      "surf_quality": "Offshore breeze",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Glassy",
+      "surf_label": "Overhead \u00b7 Offshore breeze",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1386,10 +1114,10 @@
     },
     {
       "time_utc": "2026-12-17T15:00:00Z",
-      "lead_hours": 51,
-      "hs_m": 2.14,
-      "tp_s": 13.15,
-      "wave_direction_from_deg": 307.27,
+      "lead_hours": 39,
+      "hs_m": 2.08,
+      "tp_s": 12.59,
+      "wave_direction_from_deg": 307.6,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1400,48 +1128,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.14,
-          "mean_period_s": 10.3,
-          "direction_from_deg": 307.28
+          "hs_m": 1.86,
+          "mean_period_s": 8.93,
+          "direction_from_deg": 306.09
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 1.71,
-          "direction_from_deg": 71.77
+          "hs_m": 0.92,
+          "mean_period_s": 14.32,
+          "direction_from_deg": 313.97
         },
         "wind_sea": {
           "hs_m": 0.02,
-          "mean_period_s": 1.46,
-          "direction_from_deg": 20.93
+          "mean_period_s": 1.55,
+          "direction_from_deg": 73.27
         }
       },
-      "wind_speed_ms": 4.262,
-      "wind_direction_from_deg": 77.07,
-      "cloud_cover_pct": 7.8,
+      "wind_speed_ms": 0.42,
+      "wind_direction_from_deg": 292.32,
+      "cloud_cover_pct": 18.8,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.5,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.45,
+      "air_temperature_c": 12.6,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.07,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 2.88,
-      "wave_power_kw_m": 26.59,
-      "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 97.07,
-      "wind_limit_kt": 18.2,
-      "wind_glassy_limit_kt": 5.31,
-      "wind_blown_limit_kt": 29.89,
-      "wind_speed_kt": 8.28,
-      "wind_quality": "With texture",
+      "wave_energy_kj_m2": 2.72,
+      "wave_power_kw_m": 24.05,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 47.68,
+      "wind_limit_kt": 14.12,
+      "wind_glassy_limit_kt": 4.06,
+      "wind_blown_limit_kt": 26.59,
+      "wind_speed_kt": 0.82,
+      "wind_quality": "Glassy",
       "wind_acceptable": true,
       "weather_icon": "\u2600\ufe0f",
       "weather_label": "Clear",
       "weather_code": "clear",
-      "surf_quality": "With texture",
+      "surf_quality": "Glassy",
       "surf_suitable": true,
-      "surf_label": "Overhead \u00b7 With texture",
+      "surf_label": "Overhead \u00b7 Glassy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1454,10 +1182,10 @@
     },
     {
       "time_utc": "2026-12-17T18:00:00Z",
-      "lead_hours": 54,
-      "hs_m": 2.1,
-      "tp_s": 13.16,
-      "wave_direction_from_deg": 306.93,
+      "lead_hours": 42,
+      "hs_m": 1.99,
+      "tp_s": 12.78,
+      "wave_direction_from_deg": 306.98,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1468,40 +1196,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.1,
-          "mean_period_s": 10.35,
-          "direction_from_deg": 306.94
+          "hs_m": 1.98,
+          "mean_period_s": 9.97,
+          "direction_from_deg": 306.98
         },
         "secondary_swell": {
           "hs_m": 0.02,
-          "mean_period_s": 1.48,
-          "direction_from_deg": 83.6
+          "mean_period_s": 1.46,
+          "direction_from_deg": 77.1
         },
         "wind_sea": {
-          "hs_m": 0.04,
-          "mean_period_s": 1.47,
-          "direction_from_deg": 184.44
+          "hs_m": 0.05,
+          "mean_period_s": 1.46,
+          "direction_from_deg": 182.83
         }
       },
-      "wind_speed_ms": 7.876,
-      "wind_direction_from_deg": 184.49,
+      "wind_speed_ms": 5.778,
+      "wind_direction_from_deg": 121.51,
       "cloud_cover_pct": 98.4,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 11.8,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.42,
+      "air_temperature_c": 11.4,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 2.27,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 2.77,
-      "wave_power_kw_m": 25.63,
+      "wave_energy_kj_m2": 2.49,
+      "wave_power_kw_m": 22.35,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 155.51,
+      "wind_deviation_deg": 141.51,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 15.31,
+      "wind_speed_kt": 11.23,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -1522,10 +1250,10 @@
     },
     {
       "time_utc": "2026-12-17T21:00:00Z",
-      "lead_hours": 57,
-      "hs_m": 2.09,
-      "tp_s": 13.02,
-      "wave_direction_from_deg": 306.99,
+      "lead_hours": 45,
+      "hs_m": 1.96,
+      "tp_s": 12.76,
+      "wave_direction_from_deg": 306.68,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1536,40 +1264,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.09,
-          "mean_period_s": 10.36,
-          "direction_from_deg": 307.06
+          "hs_m": 1.95,
+          "mean_period_s": 10.14,
+          "direction_from_deg": 306.94
         },
         "secondary_swell": {
           "hs_m": 0.01,
-          "mean_period_s": 2.21,
-          "direction_from_deg": 113.79
+          "mean_period_s": 2.66,
+          "direction_from_deg": 120.46
         },
         "wind_sea": {
-          "hs_m": 0.17,
-          "mean_period_s": 1.48,
-          "direction_from_deg": 170.77
+          "hs_m": 0.23,
+          "mean_period_s": 1.58,
+          "direction_from_deg": 177.28
         }
       },
-      "wind_speed_ms": 6.336,
-      "wind_direction_from_deg": 182.92,
-      "cloud_cover_pct": 100.0,
+      "wind_speed_ms": 5.549,
+      "wind_direction_from_deg": 201.59,
+      "cloud_cover_pct": 96.9,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
       "air_temperature_c": 12.3,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.41,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.26,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 2.75,
-      "wave_power_kw_m": 25.11,
+      "wave_energy_kj_m2": 2.41,
+      "wave_power_kw_m": 21.64,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 157.08,
+      "wind_deviation_deg": 138.41,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 12.32,
+      "wind_speed_kt": 10.79,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -1590,10 +1318,10 @@
     },
     {
       "time_utc": "2026-12-18T00:00:00Z",
-      "lead_hours": 60,
-      "hs_m": 2.11,
-      "tp_s": 12.66,
-      "wave_direction_from_deg": 307.09,
+      "lead_hours": 48,
+      "hs_m": 1.97,
+      "tp_s": 12.32,
+      "wave_direction_from_deg": 307.11,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1604,45 +1332,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.1,
-          "mean_period_s": 10.2,
-          "direction_from_deg": 307.5
+          "hs_m": 1.95,
+          "mean_period_s": 10.27,
+          "direction_from_deg": 307.64
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 2.63,
-          "direction_from_deg": 112.32
+          "hs_m": 0.02,
+          "mean_period_s": 2.67,
+          "direction_from_deg": 129.84
         },
         "wind_sea": {
-          "hs_m": 0.26,
+          "hs_m": 0.25,
           "mean_period_s": 1.77,
-          "direction_from_deg": 179.51
+          "direction_from_deg": 202.71
         }
       },
-      "wind_speed_ms": 6.633,
-      "wind_direction_from_deg": 202.08,
-      "cloud_cover_pct": 90.6,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 11.5,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 2.41,
+      "wind_speed_ms": 8.526,
+      "wind_direction_from_deg": 179.09,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 0.989,
+      "rain_mm_interval": 2.97,
+      "air_temperature_c": 10.1,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 2.27,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 2.8,
-      "wave_power_kw_m": 24.89,
+      "wave_energy_kj_m2": 2.44,
+      "wave_power_kw_m": 21.11,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 137.92,
+      "wind_deviation_deg": 160.91,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 12.89,
+      "wind_speed_kt": 16.57,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
-      "weather_icon": "\u2601\ufe0f",
-      "weather_label": "Overcast",
-      "weather_code": "overcast",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
       "surf_quality": "Offshore breeze",
       "surf_suitable": true,
       "surf_label": "Overhead \u00b7 Offshore breeze",
@@ -1658,10 +1386,10 @@
     },
     {
       "time_utc": "2026-12-18T03:00:00Z",
-      "lead_hours": 63,
-      "hs_m": 2.25,
-      "tp_s": 12.19,
-      "wave_direction_from_deg": 304.29,
+      "lead_hours": 51,
+      "hs_m": 2.04,
+      "tp_s": 12.21,
+      "wave_direction_from_deg": 305.24,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1672,45 +1400,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.23,
-          "mean_period_s": 10.01,
-          "direction_from_deg": 304.94
+          "hs_m": 2.03,
+          "mean_period_s": 10.06,
+          "direction_from_deg": 305.59
         },
         "secondary_swell": {
-          "hs_m": 0.03,
-          "mean_period_s": 1.85,
-          "direction_from_deg": 172.13
+          "hs_m": 0.02,
+          "mean_period_s": 2.28,
+          "direction_from_deg": 177.27
         },
         "wind_sea": {
-          "hs_m": 0.34,
-          "mean_period_s": 2.27,
-          "direction_from_deg": 267.94
+          "hs_m": 0.2,
+          "mean_period_s": 1.98,
+          "direction_from_deg": 242.95
         }
       },
-      "wind_speed_ms": 5.571,
-      "wind_direction_from_deg": 240.36,
-      "cloud_cover_pct": 31.2,
-      "rain_rate_mm_h": 0.014,
-      "rain_mm_interval": 0.04,
-      "air_temperature_c": 12.5,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 2.49,
+      "wind_speed_ms": 6.44,
+      "wind_direction_from_deg": 253.92,
+      "cloud_cover_pct": 87.5,
+      "rain_rate_mm_h": 0.055,
+      "rain_mm_interval": 0.16,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 2.31,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 3.18,
-      "wave_power_kw_m": 27.25,
-      "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 99.64,
-      "wind_limit_kt": 19.0,
-      "wind_glassy_limit_kt": 5.43,
-      "wind_blown_limit_kt": 30.57,
-      "wind_speed_kt": 10.83,
+      "wave_energy_kj_m2": 2.62,
+      "wave_power_kw_m": 22.44,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 86.08,
+      "wind_limit_kt": 15.83,
+      "wind_glassy_limit_kt": 4.91,
+      "wind_blown_limit_kt": 27.87,
+      "wind_speed_kt": 12.52,
       "wind_quality": "Choppy",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
+      "weather_icon": "\u2601\ufe0f",
+      "weather_label": "Overcast",
+      "weather_code": "overcast",
       "surf_quality": "Choppy",
       "surf_suitable": true,
       "surf_label": "Overhead \u00b7 Choppy",
@@ -1726,10 +1454,10 @@
     },
     {
       "time_utc": "2026-12-18T06:00:00Z",
-      "lead_hours": 66,
-      "hs_m": 3.1,
-      "tp_s": 12.16,
-      "wave_direction_from_deg": 303.15,
+      "lead_hours": 54,
+      "hs_m": 3.05,
+      "tp_s": 12.36,
+      "wave_direction_from_deg": 303.31,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1740,48 +1468,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.6,
-          "mean_period_s": 10.64,
-          "direction_from_deg": 307.2
+          "hs_m": 2.13,
+          "mean_period_s": 11.81,
+          "direction_from_deg": 305.63
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 8.28,
-          "direction_from_deg": 244.17
+          "hs_m": 1.01,
+          "mean_period_s": 6.96,
+          "direction_from_deg": 326.87
         },
         "wind_sea": {
-          "hs_m": 1.7,
-          "mean_period_s": 5.03,
-          "direction_from_deg": 293.45
+          "hs_m": 1.94,
+          "mean_period_s": 5.36,
+          "direction_from_deg": 294.02
         }
       },
-      "wind_speed_ms": 13.508,
-      "wind_direction_from_deg": 275.75,
-      "cloud_cover_pct": 32.8,
-      "rain_rate_mm_h": 0.082,
-      "rain_mm_interval": 0.25,
-      "air_temperature_c": 13.0,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 2.91,
+      "wind_speed_ms": 6.793,
+      "wind_direction_from_deg": 268.07,
+      "cloud_cover_pct": 85.9,
+      "rain_rate_mm_h": 0.714,
+      "rain_mm_interval": 2.14,
+      "air_temperature_c": 11.2,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 2.55,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 6.04,
-      "wave_power_kw_m": 51.6,
+      "wave_energy_kj_m2": 5.85,
+      "wave_power_kw_m": 50.77,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 64.25,
-      "wind_limit_kt": 14.86,
-      "wind_glassy_limit_kt": 4.43,
-      "wind_blown_limit_kt": 27.14,
-      "wind_speed_kt": 26.26,
-      "wind_quality": "Quite messy",
-      "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
-      "surf_quality": "Quite messy",
-      "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Quite messy",
+      "wind_deviation_deg": 71.93,
+      "wind_limit_kt": 15.2,
+      "wind_glassy_limit_kt": 4.6,
+      "wind_blown_limit_kt": 27.4,
+      "wind_speed_kt": 13.2,
+      "wind_quality": "Choppy",
+      "wind_acceptable": true,
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "Choppy",
+      "surf_suitable": true,
+      "surf_label": "Double overhead \u00b7 Choppy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1794,10 +1522,10 @@
     },
     {
       "time_utc": "2026-12-18T09:00:00Z",
-      "lead_hours": 69,
-      "hs_m": 3.62,
-      "tp_s": 12.71,
-      "wave_direction_from_deg": 301.15,
+      "lead_hours": 57,
+      "hs_m": 3.51,
+      "tp_s": 13.0,
+      "wave_direction_from_deg": 301.04,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1808,48 +1536,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 2.52,
-          "mean_period_s": 11.65,
-          "direction_from_deg": 309.76
+          "hs_m": 2.2,
+          "mean_period_s": 12.18,
+          "direction_from_deg": 310.49
         },
         "secondary_swell": {
           "hs_m": 0.02,
-          "mean_period_s": 10.97,
-          "direction_from_deg": 252.66
+          "mean_period_s": 11.02,
+          "direction_from_deg": 253.02
         },
         "wind_sea": {
-          "hs_m": 2.59,
-          "mean_period_s": 6.14,
-          "direction_from_deg": 292.94
+          "hs_m": 2.73,
+          "mean_period_s": 6.25,
+          "direction_from_deg": 294.83
         }
       },
-      "wind_speed_ms": 15.027,
-      "wind_direction_from_deg": 277.86,
-      "cloud_cover_pct": 46.9,
-      "rain_rate_mm_h": 0.467,
-      "rain_mm_interval": 1.4,
+      "wind_speed_ms": 12.89,
+      "wind_direction_from_deg": 271.43,
+      "cloud_cover_pct": 98.4,
+      "rain_rate_mm_h": 2.527,
+      "rain_mm_interval": 7.58,
       "air_temperature_c": 12.1,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 2.96,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.7,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 8.24,
-      "wave_power_kw_m": 73.54,
+      "wave_energy_kj_m2": 7.74,
+      "wave_power_kw_m": 70.72,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 62.14,
-      "wind_limit_kt": 14.76,
-      "wind_glassy_limit_kt": 4.38,
-      "wind_blown_limit_kt": 27.07,
-      "wind_speed_kt": 29.21,
-      "wind_quality": "Blown out",
+      "wind_deviation_deg": 68.57,
+      "wind_limit_kt": 15.05,
+      "wind_glassy_limit_kt": 4.52,
+      "wind_blown_limit_kt": 27.29,
+      "wind_speed_kt": 25.06,
+      "wind_quality": "Quite messy",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf26\ufe0f",
-      "weather_label": "Light rain",
-      "weather_code": "light_rain",
-      "surf_quality": "Blown out",
+      "weather_icon": "\ud83c\udf27\ufe0f",
+      "weather_label": "Rain",
+      "weather_code": "rain",
+      "surf_quality": "Quite messy",
       "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Blown out",
+      "surf_label": "Double overhead \u00b7 Quite messy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -1862,10 +1590,10 @@
     },
     {
       "time_utc": "2026-12-18T12:00:00Z",
-      "lead_hours": 72,
-      "hs_m": 3.92,
-      "tp_s": 13.22,
-      "wave_direction_from_deg": 301.77,
+      "lead_hours": 60,
+      "hs_m": 3.76,
+      "tp_s": 13.45,
+      "wave_direction_from_deg": 301.72,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1876,40 +1604,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.01,
-          "mean_period_s": 12.06,
-          "direction_from_deg": 308.03
+          "hs_m": 2.89,
+          "mean_period_s": 11.92,
+          "direction_from_deg": 307.9
         },
         "secondary_swell": {
-          "hs_m": 0.03,
+          "hs_m": 0.04,
           "mean_period_s": 10.01,
-          "direction_from_deg": 252.38
+          "direction_from_deg": 253.05
         },
         "wind_sea": {
-          "hs_m": 2.51,
-          "mean_period_s": 6.03,
-          "direction_from_deg": 292.69
+          "hs_m": 2.39,
+          "mean_period_s": 5.88,
+          "direction_from_deg": 292.59
         }
       },
-      "wind_speed_ms": 13.403,
-      "wind_direction_from_deg": 276.48,
-      "cloud_cover_pct": 70.3,
-      "rain_rate_mm_h": 0.426,
-      "rain_mm_interval": 1.28,
-      "air_temperature_c": 12.2,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 3.45,
+      "wind_speed_ms": 12.279,
+      "wind_direction_from_deg": 271.59,
+      "cloud_cover_pct": 50.0,
+      "rain_rate_mm_h": 0.851,
+      "rain_mm_interval": 2.55,
+      "air_temperature_c": 11.6,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 3.32,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 9.66,
-      "wave_power_kw_m": 89.7,
+      "wave_energy_kj_m2": 8.88,
+      "wave_power_kw_m": 83.96,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 63.52,
-      "wind_limit_kt": 14.82,
-      "wind_glassy_limit_kt": 4.41,
-      "wind_blown_limit_kt": 27.12,
-      "wind_speed_kt": 26.05,
+      "wind_deviation_deg": 68.41,
+      "wind_limit_kt": 15.04,
+      "wind_glassy_limit_kt": 4.52,
+      "wind_blown_limit_kt": 27.28,
+      "wind_speed_kt": 23.87,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf26\ufe0f",
@@ -1930,10 +1658,10 @@
     },
     {
       "time_utc": "2026-12-18T15:00:00Z",
-      "lead_hours": 75,
-      "hs_m": 4.3,
-      "tp_s": 13.57,
-      "wave_direction_from_deg": 303.98,
+      "lead_hours": 63,
+      "hs_m": 4.1,
+      "tp_s": 13.71,
+      "wave_direction_from_deg": 303.22,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -1944,45 +1672,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.86,
-          "mean_period_s": 11.63,
-          "direction_from_deg": 307.1
+          "hs_m": 3.61,
+          "mean_period_s": 11.76,
+          "direction_from_deg": 306.83
         },
         "secondary_swell": {
-          "hs_m": 0.12,
+          "hs_m": 0.02,
           "mean_period_s": 8.28,
-          "direction_from_deg": 263.55
+          "direction_from_deg": 243.3
         },
         "wind_sea": {
-          "hs_m": 1.89,
-          "mean_period_s": 5.29,
-          "direction_from_deg": 290.95
+          "hs_m": 1.94,
+          "mean_period_s": 5.34,
+          "direction_from_deg": 290.51
         }
       },
-      "wind_speed_ms": 12.213,
-      "wind_direction_from_deg": 277.35,
-      "cloud_cover_pct": 26.6,
-      "rain_rate_mm_h": 0.027,
-      "rain_mm_interval": 0.08,
-      "air_temperature_c": 12.3,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 4.17,
+      "wind_speed_ms": 10.753,
+      "wind_direction_from_deg": 277.07,
+      "cloud_cover_pct": 59.4,
+      "rain_rate_mm_h": 0.742,
+      "rain_mm_interval": 2.22,
+      "air_temperature_c": 12.0,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 3.95,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 11.62,
-      "wave_power_kw_m": 110.79,
+      "wave_energy_kj_m2": 10.56,
+      "wave_power_kw_m": 101.76,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 62.65,
-      "wind_limit_kt": 14.78,
-      "wind_glassy_limit_kt": 4.39,
-      "wind_blown_limit_kt": 27.09,
-      "wind_speed_kt": 23.74,
+      "wind_deviation_deg": 62.93,
+      "wind_limit_kt": 14.8,
+      "wind_glassy_limit_kt": 4.4,
+      "wind_blown_limit_kt": 27.1,
+      "wind_speed_kt": 20.9,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
       "surf_quality": "Quite messy",
       "surf_suitable": false,
       "surf_label": "Double overhead \u00b7 Quite messy",
@@ -1998,10 +1726,10 @@
     },
     {
       "time_utc": "2026-12-18T18:00:00Z",
-      "lead_hours": 78,
-      "hs_m": 4.46,
-      "tp_s": 14.17,
-      "wave_direction_from_deg": 306.98,
+      "lead_hours": 66,
+      "hs_m": 4.23,
+      "tp_s": 14.03,
+      "wave_direction_from_deg": 306.42,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2012,40 +1740,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.44,
-          "mean_period_s": 10.73,
-          "direction_from_deg": 307.2
+          "hs_m": 4.21,
+          "mean_period_s": 10.54,
+          "direction_from_deg": 306.7
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 1.52,
-          "direction_from_deg": 214.0
+          "hs_m": 0.05,
+          "mean_period_s": 3.51,
+          "direction_from_deg": 241.86
         },
         "wind_sea": {
           "hs_m": 0.41,
-          "mean_period_s": 2.51,
-          "direction_from_deg": 276.61
+          "mean_period_s": 2.53,
+          "direction_from_deg": 273.91
         }
       },
-      "wind_speed_ms": 7.056,
-      "wind_direction_from_deg": 273.54,
-      "cloud_cover_pct": 82.8,
-      "rain_rate_mm_h": 0.014,
-      "rain_mm_interval": 0.04,
-      "air_temperature_c": 12.0,
+      "wind_speed_ms": 4.331,
+      "wind_direction_from_deg": 251.36,
+      "cloud_cover_pct": 87.5,
+      "rain_rate_mm_h": 0.0,
+      "rain_mm_interval": 0.0,
+      "air_temperature_c": 12.4,
       "sea_surface_skin_temperature_c": 14.6,
       "water_temperature_c": 14.6,
-      "breaking_hs_m": 4.57,
+      "breaking_hs_m": 4.34,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 12.5,
-      "wave_power_kw_m": 124.46,
+      "wave_energy_kj_m2": 11.24,
+      "wave_power_kw_m": 110.84,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 66.46,
-      "wind_limit_kt": 14.95,
-      "wind_glassy_limit_kt": 4.48,
-      "wind_blown_limit_kt": 27.22,
-      "wind_speed_kt": 13.72,
+      "wind_deviation_deg": 88.64,
+      "wind_limit_kt": 15.94,
+      "wind_glassy_limit_kt": 4.97,
+      "wind_blown_limit_kt": 27.95,
+      "wind_speed_kt": 8.42,
       "wind_quality": "Choppy",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -2066,10 +1794,10 @@
     },
     {
       "time_utc": "2026-12-18T21:00:00Z",
-      "lead_hours": 81,
-      "hs_m": 4.48,
-      "tp_s": 14.62,
-      "wave_direction_from_deg": 310.06,
+      "lead_hours": 69,
+      "hs_m": 4.15,
+      "tp_s": 14.26,
+      "wave_direction_from_deg": 309.18,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2080,48 +1808,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.48,
-          "mean_period_s": 11.33,
-          "direction_from_deg": 310.07
+          "hs_m": 4.15,
+          "mean_period_s": 10.92,
+          "direction_from_deg": 309.18
         },
         "secondary_swell": {
           "hs_m": 0.01,
-          "mean_period_s": 1.88,
-          "direction_from_deg": 118.83
+          "mean_period_s": 2.06,
+          "direction_from_deg": 115.09
         },
         "wind_sea": {
           "hs_m": 0.02,
-          "mean_period_s": 1.48,
-          "direction_from_deg": 177.66
+          "mean_period_s": 1.49,
+          "direction_from_deg": 162.29
         }
       },
-      "wind_speed_ms": 3.934,
-      "wind_direction_from_deg": 169.6,
-      "cloud_cover_pct": 89.1,
+      "wind_speed_ms": 3.045,
+      "wind_direction_from_deg": 138.17,
+      "cloud_cover_pct": 100.0,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 9.9,
-      "sea_surface_skin_temperature_c": 14.3,
-      "water_temperature_c": 14.3,
-      "breaking_hs_m": 4.74,
+      "air_temperature_c": 11.4,
+      "sea_surface_skin_temperature_c": 14.4,
+      "water_temperature_c": 14.4,
+      "breaking_hs_m": 4.38,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 12.61,
-      "wave_power_kw_m": 129.56,
+      "wave_energy_kj_m2": 10.82,
+      "wave_power_kw_m": 108.44,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 170.4,
+      "wind_deviation_deg": 158.17,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 7.65,
-      "wind_quality": "Offshore breeze",
+      "wind_speed_kt": 5.92,
+      "wind_quality": "Glassy",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
       "weather_label": "Overcast",
       "weather_code": "overcast",
-      "surf_quality": "Offshore breeze",
+      "surf_quality": "Glassy",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Offshore breeze",
+      "surf_label": "Double overhead \u00b7 Glassy",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -2134,10 +1862,10 @@
     },
     {
       "time_utc": "2026-12-19T00:00:00Z",
-      "lead_hours": 84,
-      "hs_m": 4.37,
-      "tp_s": 14.51,
-      "wave_direction_from_deg": 311.64,
+      "lead_hours": 72,
+      "hs_m": 3.98,
+      "tp_s": 14.14,
+      "wave_direction_from_deg": 310.43,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2148,40 +1876,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.37,
-          "mean_period_s": 11.57,
-          "direction_from_deg": 311.63
+          "hs_m": 3.98,
+          "mean_period_s": 11.18,
+          "direction_from_deg": 310.43
         },
         "secondary_swell": {
           "hs_m": 0.0,
-          "mean_period_s": 1.9,
-          "direction_from_deg": 112.4
+          "mean_period_s": 2.08,
+          "direction_from_deg": 101.19
         },
         "wind_sea": {
           "hs_m": 0.03,
-          "mean_period_s": 1.48,
-          "direction_from_deg": 201.06
+          "mean_period_s": 1.5,
+          "direction_from_deg": 161.17
         }
       },
-      "wind_speed_ms": 5.607,
-      "wind_direction_from_deg": 169.38,
-      "cloud_cover_pct": 100.0,
+      "wind_speed_ms": 7.107,
+      "wind_direction_from_deg": 181.21,
+      "cloud_cover_pct": 92.2,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 12.2,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 4.7,
+      "air_temperature_c": 13.7,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 4.28,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 12.0,
-      "wave_power_kw_m": 122.35,
+      "wave_energy_kj_m2": 9.95,
+      "wave_power_kw_m": 98.9,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 170.62,
+      "wind_deviation_deg": 158.79,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 10.9,
+      "wind_speed_kt": 13.81,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2601\ufe0f",
@@ -2202,10 +1930,10 @@
     },
     {
       "time_utc": "2026-12-19T03:00:00Z",
-      "lead_hours": 87,
-      "hs_m": 4.04,
-      "tp_s": 14.3,
-      "wave_direction_from_deg": 311.59,
+      "lead_hours": 75,
+      "hs_m": 3.64,
+      "tp_s": 13.95,
+      "wave_direction_from_deg": 310.29,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2216,45 +1944,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.03,
-          "mean_period_s": 11.56,
-          "direction_from_deg": 311.77
+          "hs_m": 3.63,
+          "mean_period_s": 11.27,
+          "direction_from_deg": 310.46
         },
         "secondary_swell": {
           "hs_m": 0.02,
-          "mean_period_s": 2.52,
-          "direction_from_deg": 112.28
+          "mean_period_s": 2.35,
+          "direction_from_deg": 119.64
         },
         "wind_sea": {
-          "hs_m": 0.32,
-          "mean_period_s": 1.72,
-          "direction_from_deg": 191.67
+          "hs_m": 0.31,
+          "mean_period_s": 1.63,
+          "direction_from_deg": 198.79
         }
       },
-      "wind_speed_ms": 8.815,
-      "wind_direction_from_deg": 194.81,
-      "cloud_cover_pct": 39.1,
+      "wind_speed_ms": 8.135,
+      "wind_direction_from_deg": 199.65,
+      "cloud_cover_pct": 82.8,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 13.6,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 4.39,
+      "air_temperature_c": 14.5,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 3.97,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 10.26,
-      "wave_power_kw_m": 103.06,
+      "wave_energy_kj_m2": 8.33,
+      "wave_power_kw_m": 81.61,
       "wind_sector": "Offshore",
-      "wind_deviation_deg": 145.19,
+      "wind_deviation_deg": 140.35,
       "wind_limit_kt": 30.0,
       "wind_glassy_limit_kt": 7.0,
       "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 17.13,
+      "wind_speed_kt": 15.81,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
+      "weather_icon": "\u2601\ufe0f",
+      "weather_label": "Overcast",
+      "weather_code": "overcast",
       "surf_quality": "Offshore breeze",
       "surf_suitable": true,
       "surf_label": "Double overhead \u00b7 Offshore breeze",
@@ -2270,10 +1998,10 @@
     },
     {
       "time_utc": "2026-12-19T06:00:00Z",
-      "lead_hours": 90,
-      "hs_m": 3.72,
-      "tp_s": 13.7,
-      "wave_direction_from_deg": 311.44,
+      "lead_hours": 78,
+      "hs_m": 3.33,
+      "tp_s": 13.37,
+      "wave_direction_from_deg": 310.05,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2284,40 +2012,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.7,
-          "mean_period_s": 11.34,
-          "direction_from_deg": 311.7
+          "hs_m": 3.31,
+          "mean_period_s": 11.12,
+          "direction_from_deg": 310.32
         },
         "secondary_swell": {
-          "hs_m": 0.0,
-          "mean_period_s": 2.96,
-          "direction_from_deg": 121.44
+          "hs_m": 0.01,
+          "mean_period_s": 2.92,
+          "direction_from_deg": 129.88
         },
         "wind_sea": {
-          "hs_m": 0.29,
-          "mean_period_s": 1.98,
-          "direction_from_deg": 201.12
+          "hs_m": 0.27,
+          "mean_period_s": 2.0,
+          "direction_from_deg": 207.19
         }
       },
-      "wind_speed_ms": 7.659,
-      "wind_direction_from_deg": 199.65,
-      "cloud_cover_pct": 67.2,
+      "wind_speed_ms": 6.401,
+      "wind_direction_from_deg": 220.92,
+      "cloud_cover_pct": 57.8,
       "rain_rate_mm_h": 0.0,
       "rain_mm_interval": 0.0,
-      "air_temperature_c": 15.1,
-      "sea_surface_skin_temperature_c": 14.4,
-      "water_temperature_c": 14.4,
-      "breaking_hs_m": 4.06,
+      "air_temperature_c": 15.6,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 3.66,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 8.7,
-      "wave_power_kw_m": 83.71,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 140.35,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 14.89,
+      "wave_energy_kj_m2": 6.97,
+      "wave_power_kw_m": 65.46,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 119.08,
+      "wind_limit_kt": 25.05,
+      "wind_glassy_limit_kt": 6.29,
+      "wind_blown_limit_kt": 35.75,
+      "wind_speed_kt": 12.44,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\ud83c\udf24\ufe0f",
@@ -2338,10 +2066,10 @@
     },
     {
       "time_utc": "2026-12-19T09:00:00Z",
-      "lead_hours": 93,
-      "hs_m": 3.62,
-      "tp_s": 13.13,
-      "wave_direction_from_deg": 311.81,
+      "lead_hours": 81,
+      "hs_m": 3.22,
+      "tp_s": 12.89,
+      "wave_direction_from_deg": 310.47,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2352,9 +2080,9 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.62,
-          "mean_period_s": 10.73,
-          "direction_from_deg": 311.81
+          "hs_m": 3.22,
+          "mean_period_s": 10.69,
+          "direction_from_deg": 310.47
         },
         "secondary_swell": {
           "hs_m": 0.0,
@@ -2364,96 +2092,28 @@
         "wind_sea": {
           "hs_m": 0.0,
           "mean_period_s": null,
-          "direction_from_deg": 264.66
+          "direction_from_deg": 297.8
         }
       },
-      "wind_speed_ms": 2.598,
-      "wind_direction_from_deg": 299.41,
-      "cloud_cover_pct": 46.9,
-      "rain_rate_mm_h": 0.137,
-      "rain_mm_interval": 0.41,
-      "air_temperature_c": 14.6,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 3.92,
+      "wind_speed_ms": 8.764,
+      "wind_direction_from_deg": 270.25,
+      "cloud_cover_pct": 56.2,
+      "rain_rate_mm_h": 0.742,
+      "rain_mm_interval": 2.22,
+      "air_temperature_c": 14.4,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 3.53,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 8.24,
-      "wave_power_kw_m": 75.97,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 40.59,
-      "wind_limit_kt": 13.8,
-      "wind_glassy_limit_kt": 3.9,
-      "wind_blown_limit_kt": 26.35,
-      "wind_speed_kt": 5.05,
-      "wind_quality": "With texture",
-      "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf26\ufe0f",
-      "weather_label": "Light rain",
-      "weather_code": "light_rain",
-      "surf_quality": "With texture",
-      "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 With texture",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "tide_m": 0.639
-    },
-    {
-      "time_utc": "2026-12-19T12:00:00Z",
-      "lead_hours": 96,
-      "hs_m": 4.21,
-      "tp_s": 12.74,
-      "wave_direction_from_deg": 311.15,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 4.2,
-          "mean_period_s": 10.19,
-          "direction_from_deg": 311.25
-        },
-        "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 3.19,
-          "direction_from_deg": 243.86
-        },
-        "wind_sea": {
-          "hs_m": 0.25,
-          "mean_period_s": 2.2,
-          "direction_from_deg": 275.45
-        }
-      },
-      "wind_speed_ms": 8.265,
-      "wind_direction_from_deg": 261.55,
-      "cloud_cover_pct": 71.9,
-      "rain_rate_mm_h": 0.22,
-      "rain_mm_interval": 0.66,
-      "air_temperature_c": 13.6,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 4.36,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 11.14,
-      "wave_power_kw_m": 99.7,
+      "wave_energy_kj_m2": 6.52,
+      "wave_power_kw_m": 59.01,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 78.45,
-      "wind_limit_kt": 15.49,
-      "wind_glassy_limit_kt": 4.74,
-      "wind_blown_limit_kt": 27.61,
-      "wind_speed_kt": 16.07,
+      "wind_deviation_deg": 69.75,
+      "wind_limit_kt": 15.1,
+      "wind_glassy_limit_kt": 4.55,
+      "wind_blown_limit_kt": 27.32,
+      "wind_speed_kt": 17.04,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf26\ufe0f",
@@ -2470,14 +2130,14 @@
         "h2125": null,
         "h2530": null
       },
-      "tide_m": 0.869
+      "tide_m": 0.639
     },
     {
-      "time_utc": "2026-12-19T15:00:00Z",
-      "lead_hours": 99,
-      "hs_m": 4.86,
-      "tp_s": 13.13,
-      "wave_direction_from_deg": 308.7,
+      "time_utc": "2026-12-19T12:00:00Z",
+      "lead_hours": 84,
+      "hs_m": 3.95,
+      "tp_s": 12.44,
+      "wave_direction_from_deg": 309.27,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2488,40 +2148,176 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.62,
-          "mean_period_s": 11.4,
-          "direction_from_deg": 310.46
+          "hs_m": 3.88,
+          "mean_period_s": 10.09,
+          "direction_from_deg": 310.09
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 7.52,
-          "direction_from_deg": 242.62
+          "hs_m": 0.02,
+          "mean_period_s": 5.63,
+          "direction_from_deg": 251.68
         },
         "wind_sea": {
-          "hs_m": 1.51,
-          "mean_period_s": 4.78,
-          "direction_from_deg": 291.64
+          "hs_m": 0.71,
+          "mean_period_s": 3.34,
+          "direction_from_deg": 282.98
         }
       },
-      "wind_speed_ms": 4.709,
-      "wind_direction_from_deg": 203.84,
-      "cloud_cover_pct": 10.9,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 13.4,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 4.88,
+      "wind_speed_ms": 10.448,
+      "wind_direction_from_deg": 269.22,
+      "cloud_cover_pct": 62.5,
+      "rain_rate_mm_h": 0.041,
+      "rain_mm_interval": 0.12,
+      "air_temperature_c": 13.5,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 4.05,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 14.84,
-      "wave_power_kw_m": 136.93,
-      "wind_sector": "Offshore",
-      "wind_deviation_deg": 136.16,
-      "wind_limit_kt": 30.0,
-      "wind_glassy_limit_kt": 7.0,
-      "wind_blown_limit_kt": 40.0,
-      "wind_speed_kt": 9.15,
+      "wave_energy_kj_m2": 9.81,
+      "wave_power_kw_m": 85.7,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 70.78,
+      "wind_limit_kt": 15.15,
+      "wind_glassy_limit_kt": 4.57,
+      "wind_blown_limit_kt": 27.36,
+      "wind_speed_kt": 20.31,
+      "wind_quality": "Quite messy",
+      "wind_acceptable": false,
+      "weather_icon": "\ud83c\udf24\ufe0f",
+      "weather_label": "Partly cloudy",
+      "weather_code": "partly_cloudy",
+      "surf_quality": "Quite messy",
+      "surf_suitable": false,
+      "surf_label": "Double overhead \u00b7 Quite messy",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": 0.869
+    },
+    {
+      "time_utc": "2026-12-19T15:00:00Z",
+      "lead_hours": 87,
+      "hs_m": 4.57,
+      "tp_s": 12.87,
+      "wave_direction_from_deg": 307.32,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 4.57,
+          "mean_period_s": 10.09,
+          "direction_from_deg": 307.33
+        },
+        "secondary_swell": {
+          "hs_m": 0.0,
+          "mean_period_s": 5.04,
+          "direction_from_deg": 76.34
+        },
+        "wind_sea": {
+          "hs_m": 0.06,
+          "mean_period_s": 1.55,
+          "direction_from_deg": 230.77
+        }
+      },
+      "wind_speed_ms": 4.328,
+      "wind_direction_from_deg": 236.44,
+      "cloud_cover_pct": 7.8,
+      "rain_rate_mm_h": 0.0,
+      "rain_mm_interval": 0.0,
+      "air_temperature_c": 13.8,
+      "sea_surface_skin_temperature_c": 14.4,
+      "water_temperature_c": 14.4,
+      "breaking_hs_m": 4.6,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 13.13,
+      "wave_power_kw_m": 118.68,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 103.56,
+      "wind_limit_kt": 20.22,
+      "wind_glassy_limit_kt": 5.6,
+      "wind_blown_limit_kt": 31.62,
+      "wind_speed_kt": 8.41,
+      "wind_quality": "With texture",
+      "wind_acceptable": true,
+      "weather_icon": "\u2600\ufe0f",
+      "weather_label": "Clear",
+      "weather_code": "clear",
+      "surf_quality": "With texture",
+      "surf_suitable": true,
+      "surf_label": "Double overhead \u00b7 With texture",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": -0.473
+    },
+    {
+      "time_utc": "2026-12-19T18:00:00Z",
+      "lead_hours": 90,
+      "hs_m": 5.22,
+      "tp_s": 13.66,
+      "wave_direction_from_deg": 304.29,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 4.86,
+          "mean_period_s": 11.98,
+          "direction_from_deg": 306.64
+        },
+        "secondary_swell": {
+          "hs_m": 0.0,
+          "mean_period_s": 9.1,
+          "direction_from_deg": 235.05
+        },
+        "wind_sea": {
+          "hs_m": 1.91,
+          "mean_period_s": 5.46,
+          "direction_from_deg": 288.56
+        }
+      },
+      "wind_speed_ms": 4.95,
+      "wind_direction_from_deg": 217.39,
+      "cloud_cover_pct": 17.2,
+      "rain_rate_mm_h": 0.0,
+      "rain_mm_interval": 0.0,
+      "air_temperature_c": 12.4,
+      "sea_surface_skin_temperature_c": 14.4,
+      "water_temperature_c": 14.4,
+      "breaking_hs_m": 5.1,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 17.12,
+      "wave_power_kw_m": 164.35,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 122.61,
+      "wind_limit_kt": 26.15,
+      "wind_glassy_limit_kt": 6.45,
+      "wind_blown_limit_kt": 36.7,
+      "wind_speed_kt": 9.62,
       "wind_quality": "Offshore breeze",
       "wind_acceptable": true,
       "weather_icon": "\u2600\ufe0f",
@@ -2538,82 +2334,14 @@
         "h2125": null,
         "h2530": null
       },
-      "tide_m": -0.473
-    },
-    {
-      "time_utc": "2026-12-19T18:00:00Z",
-      "lead_hours": 102,
-      "hs_m": 5.62,
-      "tp_s": 14.13,
-      "wave_direction_from_deg": 306.37,
-      "spectral_band_hs_m": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
-      "wave_components": {
-        "primary_swell": {
-          "hs_m": 5.49,
-          "mean_period_s": 11.54,
-          "direction_from_deg": 307.63
-        },
-        "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 6.81,
-          "direction_from_deg": 232.92
-        },
-        "wind_sea": {
-          "hs_m": 1.2,
-          "mean_period_s": 4.29,
-          "direction_from_deg": 278.46
-        }
-      },
-      "wind_speed_ms": 14.584,
-      "wind_direction_from_deg": 267.15,
-      "cloud_cover_pct": 53.1,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 14.0,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 5.6,
-      "surf_height_class": "Double overhead",
-      "wave_exposed": true,
-      "wave_energy_kj_m2": 19.85,
-      "wave_power_kw_m": 197.06,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 72.85,
-      "wind_limit_kt": 15.24,
-      "wind_glassy_limit_kt": 4.62,
-      "wind_blown_limit_kt": 27.43,
-      "wind_speed_kt": 28.35,
-      "wind_quality": "Blown out",
-      "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
-      "surf_quality": "Blown out",
-      "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Blown out",
-      "spectral_band_energy_kj_m2": {
-        "h1012": null,
-        "h1214": null,
-        "h1417": null,
-        "h1721": null,
-        "h2125": null,
-        "h2530": null
-      },
       "tide_m": -0.972
     },
     {
       "time_utc": "2026-12-19T21:00:00Z",
-      "lead_hours": 105,
-      "hs_m": 6.4,
-      "tp_s": 15.03,
-      "wave_direction_from_deg": 305.61,
+      "lead_hours": 93,
+      "hs_m": 5.55,
+      "tp_s": 14.7,
+      "wave_direction_from_deg": 303.87,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2624,48 +2352,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.34,
-          "mean_period_s": 12.05,
-          "direction_from_deg": 306.22
+          "hs_m": 5.55,
+          "mean_period_s": 11.51,
+          "direction_from_deg": 303.91
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 5.65,
-          "direction_from_deg": 223.37
+          "hs_m": 0.0,
+          "mean_period_s": 1.84,
+          "direction_from_deg": 158.8
         },
         "wind_sea": {
-          "hs_m": 0.91,
-          "mean_period_s": 3.84,
-          "direction_from_deg": 273.26
+          "hs_m": 0.19,
+          "mean_period_s": 1.99,
+          "direction_from_deg": 248.91
         }
       },
-      "wind_speed_ms": 5.532,
-      "wind_direction_from_deg": 229.99,
-      "cloud_cover_pct": 54.7,
-      "rain_rate_mm_h": 0.0,
-      "rain_mm_interval": 0.0,
-      "air_temperature_c": 11.8,
-      "sea_surface_skin_temperature_c": 14.4,
-      "water_temperature_c": 14.4,
-      "breaking_hs_m": 6.38,
+      "wind_speed_ms": 8.088,
+      "wind_direction_from_deg": 221.51,
+      "cloud_cover_pct": 96.9,
+      "rain_rate_mm_h": 1.387,
+      "rain_mm_interval": 4.16,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 5.56,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 25.74,
-      "wave_power_kw_m": 271.83,
+      "wave_energy_kj_m2": 19.36,
+      "wave_power_kw_m": 199.93,
       "wind_sector": "Side-offshore",
-      "wind_deviation_deg": 110.01,
-      "wind_limit_kt": 22.23,
-      "wind_glassy_limit_kt": 5.89,
-      "wind_blown_limit_kt": 33.34,
-      "wind_speed_kt": 10.75,
-      "wind_quality": "Offshore breeze",
+      "wind_deviation_deg": 118.49,
+      "wind_limit_kt": 24.86,
+      "wind_glassy_limit_kt": 6.27,
+      "wind_blown_limit_kt": 35.6,
+      "wind_speed_kt": 15.72,
+      "wind_quality": "With texture",
       "wind_acceptable": true,
-      "weather_icon": "\ud83c\udf24\ufe0f",
-      "weather_label": "Partly cloudy",
-      "weather_code": "partly_cloudy",
-      "surf_quality": "Offshore breeze",
+      "weather_icon": "\ud83c\udf27\ufe0f",
+      "weather_label": "Rain",
+      "weather_code": "rain",
+      "surf_quality": "With texture",
       "surf_suitable": true,
-      "surf_label": "Double overhead \u00b7 Offshore breeze",
+      "surf_label": "Double overhead \u00b7 With texture",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -2678,10 +2406,10 @@
     },
     {
       "time_utc": "2026-12-20T00:00:00Z",
-      "lead_hours": 108,
-      "hs_m": 7.12,
-      "tp_s": 15.79,
-      "wave_direction_from_deg": 305.71,
+      "lead_hours": 96,
+      "hs_m": 6.34,
+      "tp_s": 15.75,
+      "wave_direction_from_deg": 304.03,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2692,48 +2420,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 7.06,
+          "hs_m": 6.2,
           "mean_period_s": 12.75,
-          "direction_from_deg": 306.24
+          "direction_from_deg": 304.99
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 6.22,
-          "direction_from_deg": 223.91
+          "hs_m": 0.0,
+          "mean_period_s": 8.24,
+          "direction_from_deg": 224.37
         },
         "wind_sea": {
-          "hs_m": 0.94,
-          "mean_period_s": 3.97,
-          "direction_from_deg": 274.14
+          "hs_m": 1.29,
+          "mean_period_s": 4.43,
+          "direction_from_deg": 280.87
         }
       },
-      "wind_speed_ms": 12.728,
-      "wind_direction_from_deg": 255.11,
-      "cloud_cover_pct": 93.8,
-      "rain_rate_mm_h": 0.014,
-      "rain_mm_interval": 0.04,
-      "air_temperature_c": 12.8,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 7.11,
+      "wind_speed_ms": 16.625,
+      "wind_direction_from_deg": 249.76,
+      "cloud_cover_pct": 92.2,
+      "rain_rate_mm_h": 1.456,
+      "rain_mm_interval": 4.37,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 6.33,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 31.86,
-      "wave_power_kw_m": 353.44,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 84.89,
-      "wind_limit_kt": 15.77,
-      "wind_glassy_limit_kt": 4.89,
-      "wind_blown_limit_kt": 27.83,
-      "wind_speed_kt": 24.74,
-      "wind_quality": "Quite messy",
+      "wave_energy_kj_m2": 25.26,
+      "wave_power_kw_m": 279.53,
+      "wind_sector": "Side-offshore",
+      "wind_deviation_deg": 90.24,
+      "wind_limit_kt": 16.07,
+      "wind_glassy_limit_kt": 5.01,
+      "wind_blown_limit_kt": 28.06,
+      "wind_speed_kt": 32.32,
+      "wind_quality": "Blown out",
       "wind_acceptable": false,
-      "weather_icon": "\u2601\ufe0f",
-      "weather_label": "Overcast",
-      "weather_code": "overcast",
-      "surf_quality": "Quite messy",
+      "weather_icon": "\ud83c\udf27\ufe0f",
+      "weather_label": "Rain",
+      "weather_code": "rain",
+      "surf_quality": "Blown out",
       "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Quite messy",
+      "surf_label": "Double overhead \u00b7 Blown out",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -2746,10 +2474,10 @@
     },
     {
       "time_utc": "2026-12-20T03:00:00Z",
-      "lead_hours": 111,
-      "hs_m": 7.64,
-      "tp_s": 16.69,
-      "wave_direction_from_deg": 304.17,
+      "lead_hours": 99,
+      "hs_m": 7.18,
+      "tp_s": 16.79,
+      "wave_direction_from_deg": 302.28,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2760,40 +2488,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 7.33,
-          "mean_period_s": 13.94,
-          "direction_from_deg": 305.72
+          "hs_m": 5.95,
+          "mean_period_s": 14.95,
+          "direction_from_deg": 307.33
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 10.97,
-          "direction_from_deg": 243.08
+          "hs_m": 0.0,
+          "mean_period_s": 16.04,
+          "direction_from_deg": 244.17
         },
         "wind_sea": {
-          "hs_m": 2.13,
-          "mean_period_s": 5.76,
-          "direction_from_deg": 285.34
+          "hs_m": 4.01,
+          "mean_period_s": 7.94,
+          "direction_from_deg": 291.11
         }
       },
-      "wind_speed_ms": 19.136,
-      "wind_direction_from_deg": 260.18,
+      "wind_speed_ms": 20.413,
+      "wind_direction_from_deg": 263.51,
       "cloud_cover_pct": 98.4,
-      "rain_rate_mm_h": 2.664,
-      "rain_mm_interval": 7.99,
-      "air_temperature_c": 11.7,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 7.53,
+      "rain_rate_mm_h": 2.101,
+      "rain_mm_interval": 6.3,
+      "air_temperature_c": 11.6,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 6.51,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 36.68,
-      "wave_power_kw_m": 430.15,
+      "wave_energy_kj_m2": 32.4,
+      "wave_power_kw_m": 382.19,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 79.82,
-      "wind_limit_kt": 15.55,
-      "wind_glassy_limit_kt": 4.77,
-      "wind_blown_limit_kt": 27.66,
-      "wind_speed_kt": 37.2,
+      "wind_deviation_deg": 76.49,
+      "wind_limit_kt": 15.4,
+      "wind_glassy_limit_kt": 4.7,
+      "wind_blown_limit_kt": 27.55,
+      "wind_speed_kt": 39.68,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -2814,10 +2542,10 @@
     },
     {
       "time_utc": "2026-12-20T06:00:00Z",
-      "lead_hours": 114,
-      "hs_m": 7.55,
-      "tp_s": 17.35,
-      "wave_direction_from_deg": 302.22,
+      "lead_hours": 102,
+      "hs_m": 7.6,
+      "tp_s": 17.15,
+      "wave_direction_from_deg": 301.77,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2828,40 +2556,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.4,
-          "mean_period_s": 14.95,
-          "direction_from_deg": 306.58
+          "hs_m": 6.81,
+          "mean_period_s": 14.6,
+          "direction_from_deg": 305.06
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 15.62,
-          "direction_from_deg": 242.52
+          "hs_m": 0.0,
+          "mean_period_s": 7.23,
+          "direction_from_deg": 196.3
         },
         "wind_sea": {
-          "hs_m": 4.0,
-          "mean_period_s": 7.95,
-          "direction_from_deg": 291.04
+          "hs_m": 3.38,
+          "mean_period_s": 7.13,
+          "direction_from_deg": 288.29
         }
       },
-      "wind_speed_ms": 17.453,
-      "wind_direction_from_deg": 257.79,
-      "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 0.948,
-      "rain_mm_interval": 2.84,
-      "air_temperature_c": 11.5,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 6.89,
+      "wind_speed_ms": 20.639,
+      "wind_direction_from_deg": 263.7,
+      "cloud_cover_pct": 81.2,
+      "rain_rate_mm_h": 0.989,
+      "rain_mm_interval": 2.97,
+      "air_temperature_c": 11.6,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 7.16,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 35.82,
-      "wave_power_kw_m": 436.68,
+      "wave_energy_kj_m2": 36.3,
+      "wave_power_kw_m": 437.39,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 82.21,
-      "wind_limit_kt": 15.65,
-      "wind_glassy_limit_kt": 4.83,
-      "wind_blown_limit_kt": 27.74,
-      "wind_speed_kt": 33.93,
+      "wind_deviation_deg": 76.3,
+      "wind_limit_kt": 15.39,
+      "wind_glassy_limit_kt": 4.7,
+      "wind_blown_limit_kt": 27.54,
+      "wind_speed_kt": 40.12,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf26\ufe0f",
@@ -2882,10 +2610,10 @@
     },
     {
       "time_utc": "2026-12-20T09:00:00Z",
-      "lead_hours": 117,
-      "hs_m": 7.55,
-      "tp_s": 17.43,
-      "wave_direction_from_deg": 302.04,
+      "lead_hours": 105,
+      "hs_m": 7.39,
+      "tp_s": 17.32,
+      "wave_direction_from_deg": 302.92,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2896,40 +2624,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.14,
-          "mean_period_s": 14.76,
-          "direction_from_deg": 307.88
+          "hs_m": 6.82,
+          "mean_period_s": 14.27,
+          "direction_from_deg": 305.61
         },
         "secondary_swell": {
-          "hs_m": 0.01,
-          "mean_period_s": 16.13,
-          "direction_from_deg": 244.82
+          "hs_m": 0.0,
+          "mean_period_s": 12.12,
+          "direction_from_deg": 234.88
         },
         "wind_sea": {
-          "hs_m": 4.39,
-          "mean_period_s": 8.29,
-          "direction_from_deg": 290.64
+          "hs_m": 2.84,
+          "mean_period_s": 6.5,
+          "direction_from_deg": 287.24
         }
       },
-      "wind_speed_ms": 16.908,
-      "wind_direction_from_deg": 259.77,
-      "cloud_cover_pct": 85.9,
-      "rain_rate_mm_h": 1.085,
-      "rain_mm_interval": 3.25,
-      "air_temperature_c": 11.4,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 6.67,
+      "wind_speed_ms": 20.785,
+      "wind_direction_from_deg": 266.14,
+      "cloud_cover_pct": 98.4,
+      "rain_rate_mm_h": 1.208,
+      "rain_mm_interval": 3.63,
+      "air_temperature_c": 11.6,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 7.13,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 35.82,
-      "wave_power_kw_m": 438.7,
+      "wave_energy_kj_m2": 34.32,
+      "wave_power_kw_m": 417.65,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 80.23,
-      "wind_limit_kt": 15.57,
-      "wind_glassy_limit_kt": 4.78,
-      "wind_blown_limit_kt": 27.67,
-      "wind_speed_kt": 32.87,
+      "wind_deviation_deg": 73.86,
+      "wind_limit_kt": 15.28,
+      "wind_glassy_limit_kt": 4.64,
+      "wind_blown_limit_kt": 27.46,
+      "wind_speed_kt": 40.4,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -2950,10 +2678,10 @@
     },
     {
       "time_utc": "2026-12-20T12:00:00Z",
-      "lead_hours": 120,
-      "hs_m": 7.75,
-      "tp_s": 17.14,
-      "wave_direction_from_deg": 303.21,
+      "lead_hours": 108,
+      "hs_m": 7.32,
+      "tp_s": 17.26,
+      "wave_direction_from_deg": 305.83,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -2964,48 +2692,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.23,
-          "mean_period_s": 14.63,
-          "direction_from_deg": 309.7
+          "hs_m": 6.96,
+          "mean_period_s": 13.98,
+          "direction_from_deg": 306.94
         },
         "secondary_swell": {
-          "hs_m": 0.0,
-          "mean_period_s": 16.13,
-          "direction_from_deg": 235.01
+          "hs_m": 0.03,
+          "mean_period_s": 8.28,
+          "direction_from_deg": 251.49
         },
         "wind_sea": {
-          "hs_m": 4.62,
-          "mean_period_s": 8.46,
-          "direction_from_deg": 291.52
+          "hs_m": 2.26,
+          "mean_period_s": 5.74,
+          "direction_from_deg": 295.11
         }
       },
-      "wind_speed_ms": 12.17,
-      "wind_direction_from_deg": 288.43,
-      "cloud_cover_pct": 85.9,
-      "rain_rate_mm_h": 2.692,
-      "rain_mm_interval": 8.07,
-      "air_temperature_c": 12.9,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 6.78,
+      "wind_speed_ms": 19.286,
+      "wind_direction_from_deg": 279.73,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 4.642,
+      "rain_mm_interval": 13.93,
+      "air_temperature_c": 11.8,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 7.25,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 37.75,
-      "wave_power_kw_m": 454.56,
+      "wave_energy_kj_m2": 33.67,
+      "wave_power_kw_m": 408.35,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 51.57,
-      "wind_limit_kt": 14.29,
-      "wind_glassy_limit_kt": 4.15,
-      "wind_blown_limit_kt": 26.72,
-      "wind_speed_kt": 23.66,
-      "wind_quality": "Quite messy",
+      "wind_deviation_deg": 60.27,
+      "wind_limit_kt": 14.68,
+      "wind_glassy_limit_kt": 4.34,
+      "wind_blown_limit_kt": 27.01,
+      "wind_speed_kt": 37.49,
+      "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
       "weather_label": "Rain",
       "weather_code": "rain",
-      "surf_quality": "Quite messy",
+      "surf_quality": "Blown out",
       "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Quite messy",
+      "surf_label": "Double overhead \u00b7 Blown out",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -3018,10 +2746,10 @@
     },
     {
       "time_utc": "2026-12-20T15:00:00Z",
-      "lead_hours": 123,
-      "hs_m": 7.84,
-      "tp_s": 16.59,
-      "wave_direction_from_deg": 305.39,
+      "lead_hours": 111,
+      "hs_m": 7.73,
+      "tp_s": 16.94,
+      "wave_direction_from_deg": 307.66,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3032,48 +2760,48 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.51,
-          "mean_period_s": 14.62,
-          "direction_from_deg": 309.35
+          "hs_m": 7.17,
+          "mean_period_s": 14.16,
+          "direction_from_deg": 307.18
         },
         "secondary_swell": {
-          "hs_m": 0.05,
-          "mean_period_s": 13.33,
-          "direction_from_deg": 262.17
+          "hs_m": 0.13,
+          "mean_period_s": 7.52,
+          "direction_from_deg": 263.5
         },
         "wind_sea": {
-          "hs_m": 4.36,
-          "mean_period_s": 8.13,
-          "direction_from_deg": 296.6
+          "hs_m": 2.9,
+          "mean_period_s": 6.46,
+          "direction_from_deg": 310.83
         }
       },
-      "wind_speed_ms": 13.259,
-      "wind_direction_from_deg": 310.13,
-      "cloud_cover_pct": 40.6,
-      "rain_rate_mm_h": 1.689,
-      "rain_mm_interval": 5.07,
-      "air_temperature_c": 13.4,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 7.02,
+      "wind_speed_ms": 18.446,
+      "wind_direction_from_deg": 284.65,
+      "cloud_cover_pct": 90.6,
+      "rain_rate_mm_h": 1.154,
+      "rain_mm_interval": 3.46,
+      "air_temperature_c": 12.3,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 7.47,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 38.63,
-      "wave_power_kw_m": 450.25,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 29.87,
-      "wind_limit_kt": 13.33,
-      "wind_glassy_limit_kt": 3.66,
-      "wind_blown_limit_kt": 26.0,
-      "wind_speed_kt": 25.77,
-      "wind_quality": "Quite messy",
+      "wave_energy_kj_m2": 37.55,
+      "wave_power_kw_m": 446.94,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 55.35,
+      "wind_limit_kt": 14.46,
+      "wind_glassy_limit_kt": 4.23,
+      "wind_blown_limit_kt": 26.84,
+      "wind_speed_kt": 35.86,
+      "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
       "weather_label": "Rain",
       "weather_code": "rain",
-      "surf_quality": "Quite messy",
+      "surf_quality": "Blown out",
       "surf_suitable": false,
-      "surf_label": "Double overhead \u00b7 Quite messy",
+      "surf_label": "Double overhead \u00b7 Blown out",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -3086,10 +2814,10 @@
     },
     {
       "time_utc": "2026-12-20T18:00:00Z",
-      "lead_hours": 126,
-      "hs_m": 7.71,
-      "tp_s": 16.03,
-      "wave_direction_from_deg": 307.46,
+      "lead_hours": 114,
+      "hs_m": 8.07,
+      "tp_s": 16.25,
+      "wave_direction_from_deg": 309.09,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3100,40 +2828,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 6.06,
-          "mean_period_s": 15.39,
-          "direction_from_deg": 305.63
+          "hs_m": 5.65,
+          "mean_period_s": 16.4,
+          "direction_from_deg": 303.87
         },
         "secondary_swell": {
-          "hs_m": 0.67,
-          "mean_period_s": 10.01,
-          "direction_from_deg": 351.7
+          "hs_m": 0.62,
+          "mean_period_s": 11.42,
+          "direction_from_deg": 359.95
         },
         "wind_sea": {
-          "hs_m": 4.6,
-          "mean_period_s": 8.15,
-          "direction_from_deg": 307.42
+          "hs_m": 5.65,
+          "mean_period_s": 9.0,
+          "direction_from_deg": 312.6
         }
       },
-      "wind_speed_ms": 17.397,
-      "wind_direction_from_deg": 314.17,
-      "cloud_cover_pct": 73.4,
-      "rain_rate_mm_h": 3.777,
-      "rain_mm_interval": 11.33,
-      "air_temperature_c": 13.0,
-      "sea_surface_skin_temperature_c": 14.8,
-      "water_temperature_c": 14.8,
-      "breaking_hs_m": 6.62,
+      "wind_speed_ms": 17.911,
+      "wind_direction_from_deg": 292.22,
+      "cloud_cover_pct": 68.8,
+      "rain_rate_mm_h": 1.373,
+      "rain_mm_interval": 4.12,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 6.34,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 37.36,
-      "wave_power_kw_m": 420.74,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 25.83,
-      "wind_limit_kt": 13.15,
-      "wind_glassy_limit_kt": 3.57,
-      "wind_blown_limit_kt": 25.86,
-      "wind_speed_kt": 33.82,
+      "wave_energy_kj_m2": 40.93,
+      "wave_power_kw_m": 467.28,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 47.78,
+      "wind_limit_kt": 14.12,
+      "wind_glassy_limit_kt": 4.06,
+      "wind_blown_limit_kt": 26.59,
+      "wind_speed_kt": 34.82,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -3154,10 +2882,10 @@
     },
     {
       "time_utc": "2026-12-20T21:00:00Z",
-      "lead_hours": 129,
-      "hs_m": 7.24,
-      "tp_s": 15.7,
-      "wave_direction_from_deg": 309.4,
+      "lead_hours": 117,
+      "hs_m": 7.89,
+      "tp_s": 15.75,
+      "wave_direction_from_deg": 311.67,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3168,40 +2896,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 5.79,
-          "mean_period_s": 14.84,
-          "direction_from_deg": 306.75
+          "hs_m": 5.96,
+          "mean_period_s": 15.36,
+          "direction_from_deg": 307.94
         },
         "secondary_swell": {
-          "hs_m": 1.36,
-          "mean_period_s": 8.08,
-          "direction_from_deg": 359.48
+          "hs_m": 0.82,
+          "mean_period_s": 11.02,
+          "direction_from_deg": 353.19
         },
         "wind_sea": {
-          "hs_m": 4.11,
-          "mean_period_s": 7.71,
-          "direction_from_deg": 309.48
+          "hs_m": 4.96,
+          "mean_period_s": 8.45,
+          "direction_from_deg": 313.13
         }
       },
-      "wind_speed_ms": 16.042,
-      "wind_direction_from_deg": 313.82,
-      "cloud_cover_pct": 45.3,
-      "rain_rate_mm_h": 1.044,
-      "rain_mm_interval": 3.13,
-      "air_temperature_c": 13.2,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 6.33,
+      "wind_speed_ms": 16.251,
+      "wind_direction_from_deg": 296.56,
+      "cloud_cover_pct": 73.4,
+      "rain_rate_mm_h": 4.642,
+      "rain_mm_interval": 13.93,
+      "air_temperature_c": 12.1,
+      "sea_surface_skin_temperature_c": 14.8,
+      "water_temperature_c": 14.8,
+      "breaking_hs_m": 6.59,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 32.94,
-      "wave_power_kw_m": 363.37,
+      "wave_energy_kj_m2": 39.12,
+      "wave_power_kw_m": 432.92,
       "wind_sector": "Onshore",
-      "wind_deviation_deg": 26.18,
-      "wind_limit_kt": 13.16,
-      "wind_glassy_limit_kt": 3.58,
-      "wind_blown_limit_kt": 25.87,
-      "wind_speed_kt": 31.18,
+      "wind_deviation_deg": 43.44,
+      "wind_limit_kt": 13.93,
+      "wind_glassy_limit_kt": 3.97,
+      "wind_blown_limit_kt": 26.45,
+      "wind_speed_kt": 31.59,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -3222,10 +2950,10 @@
     },
     {
       "time_utc": "2026-12-21T00:00:00Z",
-      "lead_hours": 132,
-      "hs_m": 6.92,
-      "tp_s": 15.46,
-      "wave_direction_from_deg": 311.77,
+      "lead_hours": 120,
+      "hs_m": 7.46,
+      "tp_s": 15.43,
+      "wave_direction_from_deg": 314.84,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3236,40 +2964,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 5.93,
-          "mean_period_s": 13.71,
-          "direction_from_deg": 312.18
+          "hs_m": 6.5,
+          "mean_period_s": 13.62,
+          "direction_from_deg": 314.57
         },
         "secondary_swell": {
-          "hs_m": 0.09,
+          "hs_m": 0.35,
           "mean_period_s": 9.08,
-          "direction_from_deg": 263.1
+          "direction_from_deg": 273.89
         },
         "wind_sea": {
-          "hs_m": 3.58,
-          "mean_period_s": 7.24,
-          "direction_from_deg": 310.7
+          "hs_m": 3.65,
+          "mean_period_s": 7.25,
+          "direction_from_deg": 316.33
         }
       },
-      "wind_speed_ms": 13.898,
-      "wind_direction_from_deg": 316.07,
-      "cloud_cover_pct": 56.2,
-      "rain_rate_mm_h": 5.191,
-      "rain_mm_interval": 15.57,
-      "air_temperature_c": 12.5,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 6.42,
+      "wind_speed_ms": 13.879,
+      "wind_direction_from_deg": 290.17,
+      "cloud_cover_pct": 96.9,
+      "rain_rate_mm_h": 2.774,
+      "rain_mm_interval": 8.32,
+      "air_temperature_c": 12.4,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 6.97,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 30.09,
-      "wave_power_kw_m": 326.89,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 23.93,
-      "wind_limit_kt": 13.06,
-      "wind_glassy_limit_kt": 3.53,
-      "wind_blown_limit_kt": 25.8,
-      "wind_speed_kt": 27.02,
+      "wave_energy_kj_m2": 34.97,
+      "wave_power_kw_m": 379.16,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 49.83,
+      "wind_limit_kt": 14.21,
+      "wind_glassy_limit_kt": 4.11,
+      "wind_blown_limit_kt": 26.66,
+      "wind_speed_kt": 26.98,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -3290,10 +3018,10 @@
     },
     {
       "time_utc": "2026-12-21T03:00:00Z",
-      "lead_hours": 135,
-      "hs_m": 6.59,
-      "tp_s": 15.06,
-      "wave_direction_from_deg": 313.87,
+      "lead_hours": 123,
+      "hs_m": 6.94,
+      "tp_s": 14.91,
+      "wave_direction_from_deg": 317.0,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3304,45 +3032,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 5.93,
-          "mean_period_s": 12.98,
-          "direction_from_deg": 314.77
+          "hs_m": 5.48,
+          "mean_period_s": 14.37,
+          "direction_from_deg": 313.53
         },
         "secondary_swell": {
-          "hs_m": 0.09,
-          "mean_period_s": 8.28,
-          "direction_from_deg": 263.02
+          "hs_m": 1.45,
+          "mean_period_s": 8.19,
+          "direction_from_deg": 12.04
         },
         "wind_sea": {
-          "hs_m": 2.89,
-          "mean_period_s": 6.53,
-          "direction_from_deg": 310.15
+          "hs_m": 3.98,
+          "mean_period_s": 7.65,
+          "direction_from_deg": 317.21
         }
       },
-      "wind_speed_ms": 15.128,
-      "wind_direction_from_deg": 314.48,
-      "cloud_cover_pct": 45.3,
-      "rain_rate_mm_h": 0.439,
-      "rain_mm_interval": 1.32,
-      "air_temperature_c": 12.5,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 6.36,
+      "wind_speed_ms": 14.949,
+      "wind_direction_from_deg": 287.51,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 1.236,
+      "rain_mm_interval": 3.71,
+      "air_temperature_c": 12.0,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 6.13,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 27.29,
-      "wave_power_kw_m": 288.78,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 25.52,
-      "wind_limit_kt": 13.13,
-      "wind_glassy_limit_kt": 3.57,
-      "wind_blown_limit_kt": 25.85,
-      "wind_speed_kt": 29.41,
+      "wave_energy_kj_m2": 30.27,
+      "wave_power_kw_m": 317.08,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 52.49,
+      "wind_limit_kt": 14.33,
+      "wind_glassy_limit_kt": 4.17,
+      "wind_blown_limit_kt": 26.75,
+      "wind_speed_kt": 29.06,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf26\ufe0f",
-      "weather_label": "Light rain",
-      "weather_code": "light_rain",
+      "weather_icon": "\ud83c\udf27\ufe0f",
+      "weather_label": "Rain",
+      "weather_code": "rain",
       "surf_quality": "Blown out",
       "surf_suitable": false,
       "surf_label": "Double overhead \u00b7 Blown out",
@@ -3358,10 +3086,10 @@
     },
     {
       "time_utc": "2026-12-21T06:00:00Z",
-      "lead_hours": 138,
-      "hs_m": 6.09,
-      "tp_s": 14.57,
-      "wave_direction_from_deg": 315.84,
+      "lead_hours": 126,
+      "hs_m": 6.19,
+      "tp_s": 14.4,
+      "wave_direction_from_deg": 317.69,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3372,40 +3100,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 5.63,
-          "mean_period_s": 12.14,
-          "direction_from_deg": 317.14
+          "hs_m": 5.31,
+          "mean_period_s": 12.61,
+          "direction_from_deg": 319.72
         },
         "secondary_swell": {
-          "hs_m": 0.1,
-          "mean_period_s": 7.51,
-          "direction_from_deg": 262.9
+          "hs_m": 0.26,
+          "mean_period_s": 9.1,
+          "direction_from_deg": 273.91
         },
         "wind_sea": {
-          "hs_m": 2.31,
-          "mean_period_s": 5.86,
-          "direction_from_deg": 308.25
+          "hs_m": 3.17,
+          "mean_period_s": 6.9,
+          "direction_from_deg": 312.44
         }
       },
-      "wind_speed_ms": 13.621,
-      "wind_direction_from_deg": 307.83,
-      "cloud_cover_pct": 92.2,
-      "rain_rate_mm_h": 0.645,
-      "rain_mm_interval": 1.94,
-      "air_temperature_c": 11.8,
+      "wind_speed_ms": 14.044,
+      "wind_direction_from_deg": 280.08,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 0.851,
+      "rain_mm_interval": 2.55,
+      "air_temperature_c": 12.0,
       "sea_surface_skin_temperature_c": 14.6,
       "water_temperature_c": 14.6,
-      "breaking_hs_m": 6.0,
+      "breaking_hs_m": 5.82,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 23.31,
-      "wave_power_kw_m": 238.6,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 32.17,
-      "wind_limit_kt": 13.43,
-      "wind_glassy_limit_kt": 3.71,
-      "wind_blown_limit_kt": 26.07,
-      "wind_speed_kt": 26.48,
+      "wave_energy_kj_m2": 24.08,
+      "wave_power_kw_m": 243.62,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 59.92,
+      "wind_limit_kt": 14.66,
+      "wind_glassy_limit_kt": 4.33,
+      "wind_blown_limit_kt": 27.0,
+      "wind_speed_kt": 27.3,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf26\ufe0f",
@@ -3426,10 +3154,10 @@
     },
     {
       "time_utc": "2026-12-21T09:00:00Z",
-      "lead_hours": 141,
-      "hs_m": 5.66,
-      "tp_s": 14.08,
-      "wave_direction_from_deg": 317.56,
+      "lead_hours": 129,
+      "hs_m": 5.38,
+      "tp_s": 13.64,
+      "wave_direction_from_deg": 318.45,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3440,40 +3168,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 5.17,
-          "mean_period_s": 11.86,
-          "direction_from_deg": 319.28
+          "hs_m": 4.95,
+          "mean_period_s": 11.31,
+          "direction_from_deg": 321.51
         },
         "secondary_swell": {
-          "hs_m": 0.21,
+          "hs_m": 0.22,
           "mean_period_s": 8.28,
-          "direction_from_deg": 273.78
+          "direction_from_deg": 273.51
         },
         "wind_sea": {
-          "hs_m": 2.3,
-          "mean_period_s": 5.83,
-          "direction_from_deg": 309.35
+          "hs_m": 2.08,
+          "mean_period_s": 5.62,
+          "direction_from_deg": 301.84
         }
       },
-      "wind_speed_ms": 11.983,
-      "wind_direction_from_deg": 299.41,
+      "wind_speed_ms": 10.058,
+      "wind_direction_from_deg": 258.41,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 0.137,
-      "rain_mm_interval": 0.41,
+      "rain_rate_mm_h": 0.467,
+      "rain_mm_interval": 1.4,
       "air_temperature_c": 13.0,
       "sea_surface_skin_temperature_c": 14.6,
       "water_temperature_c": 14.6,
-      "breaking_hs_m": 5.57,
+      "breaking_hs_m": 5.32,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 20.13,
-      "wave_power_kw_m": 199.16,
-      "wind_sector": "Onshore",
-      "wind_deviation_deg": 40.59,
-      "wind_limit_kt": 13.8,
-      "wind_glassy_limit_kt": 3.9,
-      "wind_blown_limit_kt": 26.35,
-      "wind_speed_kt": 23.29,
+      "wave_energy_kj_m2": 18.19,
+      "wave_power_kw_m": 174.32,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 81.59,
+      "wind_limit_kt": 15.63,
+      "wind_glassy_limit_kt": 4.81,
+      "wind_blown_limit_kt": 27.72,
+      "wind_speed_kt": 19.55,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf26\ufe0f",
@@ -3494,10 +3222,10 @@
     },
     {
       "time_utc": "2026-12-21T12:00:00Z",
-      "lead_hours": 144,
-      "hs_m": 5.16,
-      "tp_s": 13.36,
-      "wave_direction_from_deg": 318.76,
+      "lead_hours": 132,
+      "hs_m": 4.7,
+      "tp_s": 13.09,
+      "wave_direction_from_deg": 318.03,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3508,40 +3236,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 4.63,
-          "mean_period_s": 11.53,
-          "direction_from_deg": 321.04
+          "hs_m": 4.33,
+          "mean_period_s": 10.86,
+          "direction_from_deg": 321.76
         },
         "secondary_swell": {
-          "hs_m": 0.18,
+          "hs_m": 0.06,
           "mean_period_s": 8.28,
-          "direction_from_deg": 273.52
+          "direction_from_deg": 262.45
         },
         "wind_sea": {
-          "hs_m": 2.27,
-          "mean_period_s": 5.83,
-          "direction_from_deg": 309.76
+          "hs_m": 1.84,
+          "mean_period_s": 5.29,
+          "direction_from_deg": 297.34
         }
       },
-      "wind_speed_ms": 11.618,
-      "wind_direction_from_deg": 289.74,
+      "wind_speed_ms": 13.404,
+      "wind_direction_from_deg": 261.3,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.057,
-      "rain_mm_interval": 3.17,
-      "air_temperature_c": 12.4,
-      "sea_surface_skin_temperature_c": 14.5,
-      "water_temperature_c": 14.5,
-      "breaking_hs_m": 5.05,
+      "rain_rate_mm_h": 3.419,
+      "rain_mm_interval": 10.26,
+      "air_temperature_c": 13.8,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 4.69,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 16.73,
-      "wave_power_kw_m": 157.07,
+      "wave_energy_kj_m2": 13.88,
+      "wave_power_kw_m": 127.68,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 50.26,
-      "wind_limit_kt": 14.23,
-      "wind_glassy_limit_kt": 4.12,
-      "wind_blown_limit_kt": 26.68,
-      "wind_speed_kt": 22.58,
+      "wind_deviation_deg": 78.7,
+      "wind_limit_kt": 15.5,
+      "wind_glassy_limit_kt": 4.75,
+      "wind_blown_limit_kt": 27.62,
+      "wind_speed_kt": 26.06,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -3561,11 +3289,11 @@
       "tide_m": 1.162
     },
     {
-      "time_utc": "2026-12-21T18:00:00Z",
-      "lead_hours": 150,
-      "hs_m": 4.04,
-      "tp_s": 12.69,
-      "wave_direction_from_deg": 316.92,
+      "time_utc": "2026-12-21T15:00:00Z",
+      "lead_hours": 135,
+      "hs_m": 4.24,
+      "tp_s": 12.6,
+      "wave_direction_from_deg": 315.39,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3576,45 +3304,113 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.81,
-          "mean_period_s": 10.09,
-          "direction_from_deg": 320.25
+          "hs_m": 3.17,
+          "mean_period_s": 10.2,
+          "direction_from_deg": 327.81
         },
         "secondary_swell": {
-          "hs_m": 0.03,
-          "mean_period_s": 7.52,
-          "direction_from_deg": 251.36
+          "hs_m": 1.73,
+          "mean_period_s": 13.9,
+          "direction_from_deg": 303.74
         },
         "wind_sea": {
-          "hs_m": 1.32,
-          "mean_period_s": 4.58,
-          "direction_from_deg": 288.68
+          "hs_m": 2.22,
+          "mean_period_s": 5.76,
+          "direction_from_deg": 296.52
         }
       },
-      "wind_speed_ms": 15.494,
-      "wind_direction_from_deg": 277.26,
+      "wind_speed_ms": 17.437,
+      "wind_direction_from_deg": 279.33,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.236,
-      "rain_mm_interval": 7.42,
-      "air_temperature_c": 13.4,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 4.1,
+      "rain_rate_mm_h": 0.439,
+      "rain_mm_interval": 1.32,
+      "air_temperature_c": 14.4,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 3.58,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 10.26,
-      "wave_power_kw_m": 91.45,
+      "wave_energy_kj_m2": 11.3,
+      "wave_power_kw_m": 100.02,
       "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 62.74,
-      "wind_limit_kt": 14.79,
-      "wind_glassy_limit_kt": 4.39,
-      "wind_blown_limit_kt": 27.09,
-      "wind_speed_kt": 30.12,
+      "wind_deviation_deg": 60.67,
+      "wind_limit_kt": 14.7,
+      "wind_glassy_limit_kt": 4.35,
+      "wind_blown_limit_kt": 27.02,
+      "wind_speed_kt": 33.89,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf27\ufe0f",
-      "weather_label": "Rain",
-      "weather_code": "rain",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "Blown out",
+      "surf_suitable": false,
+      "surf_label": "Double overhead \u00b7 Blown out",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": 0.701
+    },
+    {
+      "time_utc": "2026-12-21T18:00:00Z",
+      "lead_hours": 138,
+      "hs_m": 3.96,
+      "tp_s": 12.11,
+      "wave_direction_from_deg": 311.16,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 2.77,
+          "mean_period_s": 10.54,
+          "direction_from_deg": 326.68
+        },
+        "secondary_swell": {
+          "hs_m": 0.01,
+          "mean_period_s": 12.12,
+          "direction_from_deg": 253.65
+        },
+        "wind_sea": {
+          "hs_m": 2.83,
+          "mean_period_s": 6.54,
+          "direction_from_deg": 296.55
+        }
+      },
+      "wind_speed_ms": 15.272,
+      "wind_direction_from_deg": 273.71,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 6.345,
+      "rain_mm_interval": 19.03,
+      "air_temperature_c": 14.1,
+      "sea_surface_skin_temperature_c": 14.7,
+      "water_temperature_c": 14.7,
+      "breaking_hs_m": 3.23,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 9.86,
+      "wave_power_kw_m": 83.85,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 66.29,
+      "wind_limit_kt": 14.95,
+      "wind_glassy_limit_kt": 4.47,
+      "wind_blown_limit_kt": 27.21,
+      "wind_speed_kt": 29.69,
+      "wind_quality": "Blown out",
+      "wind_acceptable": false,
+      "weather_icon": "\u26c8\ufe0f",
+      "weather_label": "Intense rain",
+      "weather_code": "heavy_rain",
       "surf_quality": "Blown out",
       "surf_suitable": false,
       "surf_label": "Double overhead \u00b7 Blown out",
@@ -3629,11 +3425,11 @@
       "tide_m": -1.147
     },
     {
-      "time_utc": "2026-12-22T00:00:00Z",
-      "lead_hours": 156,
-      "hs_m": 3.49,
-      "tp_s": 11.93,
-      "wave_direction_from_deg": 312.47,
+      "time_utc": "2026-12-21T21:00:00Z",
+      "lead_hours": 141,
+      "hs_m": 3.9,
+      "tp_s": 11.55,
+      "wave_direction_from_deg": 308.59,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3644,40 +3440,40 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.15,
-          "mean_period_s": 9.55,
-          "direction_from_deg": 318.52
+          "hs_m": 2.37,
+          "mean_period_s": 10.24,
+          "direction_from_deg": 328.29
         },
         "secondary_swell": {
           "hs_m": 0.01,
-          "mean_period_s": 8.28,
-          "direction_from_deg": 234.72
+          "mean_period_s": 12.12,
+          "direction_from_deg": 253.31
         },
         "wind_sea": {
-          "hs_m": 1.49,
-          "mean_period_s": 4.77,
-          "direction_from_deg": 284.48
+          "hs_m": 3.1,
+          "mean_period_s": 6.74,
+          "direction_from_deg": 297.38
         }
       },
-      "wind_speed_ms": 16.598,
-      "wind_direction_from_deg": 280.99,
+      "wind_speed_ms": 14.46,
+      "wind_direction_from_deg": 315.5,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 1.126,
-      "rain_mm_interval": 6.76,
-      "air_temperature_c": 14.1,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 3.42,
+      "rain_rate_mm_h": 3.021,
+      "rain_mm_interval": 9.06,
+      "air_temperature_c": 13.7,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.82,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 7.65,
-      "wave_power_kw_m": 64.16,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 59.01,
-      "wind_limit_kt": 14.62,
-      "wind_glassy_limit_kt": 4.31,
-      "wind_blown_limit_kt": 26.97,
-      "wind_speed_kt": 32.26,
+      "wave_energy_kj_m2": 9.56,
+      "wave_power_kw_m": 77.57,
+      "wind_sector": "Onshore",
+      "wind_deviation_deg": 24.5,
+      "wind_limit_kt": 13.09,
+      "wind_glassy_limit_kt": 3.54,
+      "wind_blown_limit_kt": 25.82,
+      "wind_speed_kt": 28.11,
       "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
@@ -3694,14 +3490,14 @@
         "h2125": null,
         "h2530": null
       },
-      "tide_m": 1.101
+      "tide_m": -0.792
     },
     {
-      "time_utc": "2026-12-22T06:00:00Z",
-      "lead_hours": 162,
-      "hs_m": 3.87,
-      "tp_s": 10.09,
-      "wave_direction_from_deg": 309.52,
+      "time_utc": "2026-12-22T00:00:00Z",
+      "lead_hours": 144,
+      "hs_m": 4.16,
+      "tp_s": 9.75,
+      "wave_direction_from_deg": 308.43,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3712,48 +3508,116 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 1.76,
-          "mean_period_s": 12.06,
-          "direction_from_deg": 316.43
+          "hs_m": 1.97,
+          "mean_period_s": 9.48,
+          "direction_from_deg": 339.01
         },
         "secondary_swell": {
-          "hs_m": 0.98,
-          "mean_period_s": 9.15,
-          "direction_from_deg": 341.08
+          "hs_m": 0.67,
+          "mean_period_s": 12.87,
+          "direction_from_deg": 315.0
         },
         "wind_sea": {
-          "hs_m": 3.27,
-          "mean_period_s": 6.98,
-          "direction_from_deg": 304.52
+          "hs_m": 3.53,
+          "mean_period_s": 7.2,
+          "direction_from_deg": 299.18
         }
       },
-      "wind_speed_ms": 13.236,
-      "wind_direction_from_deg": 279.1,
-      "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 3.955,
-      "rain_mm_interval": 23.73,
-      "air_temperature_c": 14.1,
-      "sea_surface_skin_temperature_c": 14.6,
-      "water_temperature_c": 14.6,
-      "breaking_hs_m": 2.29,
+      "wind_speed_ms": 14.881,
+      "wind_direction_from_deg": 305.26,
+      "cloud_cover_pct": 56.2,
+      "rain_rate_mm_h": 0.055,
+      "rain_mm_interval": 0.16,
+      "air_temperature_c": 13.4,
+      "sea_surface_skin_temperature_c": 14.5,
+      "water_temperature_c": 14.5,
+      "breaking_hs_m": 2.37,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
+      "wave_energy_kj_m2": 10.88,
+      "wave_power_kw_m": 74.5,
+      "wind_sector": "Onshore",
+      "wind_deviation_deg": 34.74,
+      "wind_limit_kt": 13.54,
+      "wind_glassy_limit_kt": 3.77,
+      "wind_blown_limit_kt": 26.16,
+      "wind_speed_kt": 28.93,
+      "wind_quality": "Blown out",
+      "wind_acceptable": false,
+      "weather_icon": "\ud83c\udf24\ufe0f",
+      "weather_label": "Partly cloudy",
+      "weather_code": "partly_cloudy",
+      "surf_quality": "Blown out",
+      "surf_suitable": false,
+      "surf_label": "Overhead \u00b7 Blown out",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": 1.101
+    },
+    {
+      "time_utc": "2026-12-22T06:00:00Z",
+      "lead_hours": 150,
+      "hs_m": 3.87,
+      "tp_s": 10.31,
+      "wave_direction_from_deg": 307.7,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 2.55,
+          "mean_period_s": 9.51,
+          "direction_from_deg": 315.93
+        },
+        "secondary_swell": {
+          "hs_m": 1.49,
+          "mean_period_s": 11.73,
+          "direction_from_deg": 324.79
+        },
+        "wind_sea": {
+          "hs_m": 2.5,
+          "mean_period_s": 6.25,
+          "direction_from_deg": 292.88
+        }
+      },
+      "wind_speed_ms": 13.713,
+      "wind_direction_from_deg": 312.58,
+      "cloud_cover_pct": 96.9,
+      "rain_rate_mm_h": 2.774,
+      "rain_mm_interval": 16.64,
+      "air_temperature_c": 11.6,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.85,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
       "wave_energy_kj_m2": 9.41,
-      "wave_power_kw_m": 66.72,
-      "wind_sector": "Side-onshore",
-      "wind_deviation_deg": 60.9,
-      "wind_limit_kt": 14.71,
-      "wind_glassy_limit_kt": 4.35,
-      "wind_blown_limit_kt": 27.03,
-      "wind_speed_kt": 25.73,
-      "wind_quality": "Quite messy",
+      "wave_power_kw_m": 68.18,
+      "wind_sector": "Onshore",
+      "wind_deviation_deg": 27.42,
+      "wind_limit_kt": 13.22,
+      "wind_glassy_limit_kt": 3.61,
+      "wind_blown_limit_kt": 25.91,
+      "wind_speed_kt": 26.66,
+      "wind_quality": "Blown out",
       "wind_acceptable": false,
       "weather_icon": "\ud83c\udf27\ufe0f",
       "weather_label": "Rain",
       "weather_code": "rain",
-      "surf_quality": "Quite messy",
+      "surf_quality": "Blown out",
       "surf_suitable": false,
-      "surf_label": "Overhead \u00b7 Quite messy",
+      "surf_label": "Double overhead \u00b7 Blown out",
       "spectral_band_energy_kj_m2": {
         "h1012": null,
         "h1214": null,
@@ -3766,10 +3630,10 @@
     },
     {
       "time_utc": "2026-12-22T12:00:00Z",
-      "lead_hours": 168,
-      "hs_m": 4.13,
-      "tp_s": 9.78,
-      "wave_direction_from_deg": 310.88,
+      "lead_hours": 156,
+      "hs_m": 3.75,
+      "tp_s": 9.92,
+      "wave_direction_from_deg": 308.88,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3780,45 +3644,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 1.19,
-          "mean_period_s": 11.72,
-          "direction_from_deg": 334.46
+          "hs_m": 1.81,
+          "mean_period_s": 11.74,
+          "direction_from_deg": 312.9
         },
         "secondary_swell": {
-          "hs_m": 1.15,
-          "mean_period_s": 8.33,
-          "direction_from_deg": 352.12
+          "hs_m": 1.22,
+          "mean_period_s": 8.28,
+          "direction_from_deg": 345.51
         },
         "wind_sea": {
-          "hs_m": 3.63,
-          "mean_period_s": 7.32,
-          "direction_from_deg": 305.55
+          "hs_m": 3.04,
+          "mean_period_s": 6.81,
+          "direction_from_deg": 301.7
         }
       },
-      "wind_speed_ms": 13.001,
-      "wind_direction_from_deg": 300.62,
-      "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 5.026,
-      "rain_mm_interval": 30.16,
-      "air_temperature_c": 14.9,
+      "wind_speed_ms": 11.647,
+      "wind_direction_from_deg": 313.86,
+      "cloud_cover_pct": 98.4,
+      "rain_rate_mm_h": 0.192,
+      "rain_mm_interval": 1.15,
+      "air_temperature_c": 12.8,
       "sea_surface_skin_temperature_c": 14.6,
       "water_temperature_c": 14.6,
-      "breaking_hs_m": 1.7,
+      "breaking_hs_m": 2.29,
       "surf_height_class": "Overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 10.72,
-      "wave_power_kw_m": 73.66,
+      "wave_energy_kj_m2": 8.84,
+      "wave_power_kw_m": 61.6,
       "wind_sector": "Onshore",
-      "wind_deviation_deg": 39.38,
-      "wind_limit_kt": 13.75,
-      "wind_glassy_limit_kt": 3.88,
-      "wind_blown_limit_kt": 26.31,
-      "wind_speed_kt": 25.27,
+      "wind_deviation_deg": 26.14,
+      "wind_limit_kt": 13.16,
+      "wind_glassy_limit_kt": 3.58,
+      "wind_blown_limit_kt": 25.87,
+      "wind_speed_kt": 22.64,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf27\ufe0f",
-      "weather_label": "Rain",
-      "weather_code": "rain",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
       "surf_quality": "Quite messy",
       "surf_suitable": false,
       "surf_label": "Overhead \u00b7 Quite messy",
@@ -3834,10 +3698,10 @@
     },
     {
       "time_utc": "2026-12-22T18:00:00Z",
-      "lead_hours": 174,
-      "hs_m": 4.1,
-      "tp_s": 10.24,
-      "wave_direction_from_deg": 319.66,
+      "lead_hours": 162,
+      "hs_m": 3.16,
+      "tp_s": 10.25,
+      "wave_direction_from_deg": 314.14,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3848,40 +3712,108 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.04,
-          "mean_period_s": 10.15,
-          "direction_from_deg": 326.53
+          "hs_m": 2.78,
+          "mean_period_s": 7.9,
+          "direction_from_deg": 311.05
         },
         "secondary_swell": {
-          "hs_m": 0.3,
-          "mean_period_s": 8.28,
-          "direction_from_deg": 271.57
+          "hs_m": 1.27,
+          "mean_period_s": 12.21,
+          "direction_from_deg": 326.16
         },
         "wind_sea": {
-          "hs_m": 2.7,
-          "mean_period_s": 6.32,
-          "direction_from_deg": 312.63
+          "hs_m": 0.8,
+          "mean_period_s": 3.52,
+          "direction_from_deg": 317.77
         }
       },
-      "wind_speed_ms": 8.113,
-      "wind_direction_from_deg": 316.62,
+      "wind_speed_ms": 10.11,
+      "wind_direction_from_deg": 318.64,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 0.027,
-      "rain_mm_interval": 0.16,
-      "air_temperature_c": 14.4,
-      "sea_surface_skin_temperature_c": 14.7,
-      "water_temperature_c": 14.7,
-      "breaking_hs_m": 3.44,
+      "rain_rate_mm_h": 0.11,
+      "rain_mm_interval": 0.66,
+      "air_temperature_c": 13.3,
+      "sea_surface_skin_temperature_c": 14.6,
+      "water_temperature_c": 14.6,
+      "breaking_hs_m": 2.84,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 10.56,
-      "wave_power_kw_m": 76.01,
+      "wave_energy_kj_m2": 6.28,
+      "wave_power_kw_m": 45.19,
       "wind_sector": "Onshore",
-      "wind_deviation_deg": 23.38,
-      "wind_limit_kt": 13.04,
-      "wind_glassy_limit_kt": 3.52,
-      "wind_blown_limit_kt": 25.78,
-      "wind_speed_kt": 15.77,
+      "wind_deviation_deg": 21.36,
+      "wind_limit_kt": 12.95,
+      "wind_glassy_limit_kt": 3.47,
+      "wind_blown_limit_kt": 25.71,
+      "wind_speed_kt": 19.65,
+      "wind_quality": "Quite messy",
+      "wind_acceptable": false,
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "Quite messy",
+      "surf_suitable": false,
+      "surf_label": "Double overhead \u00b7 Quite messy",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": -0.779
+    },
+    {
+      "time_utc": "2026-12-23T00:00:00Z",
+      "lead_hours": 168,
+      "hs_m": 2.96,
+      "tp_s": 10.4,
+      "wave_direction_from_deg": 315.7,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 2.88,
+          "mean_period_s": 8.28,
+          "direction_from_deg": 315.36
+        },
+        "secondary_swell": {
+          "hs_m": 0.04,
+          "mean_period_s": 0.7,
+          "direction_from_deg": 181.62
+        },
+        "wind_sea": {
+          "hs_m": 0.67,
+          "mean_period_s": 3.19,
+          "direction_from_deg": 321.47
+        }
+      },
+      "wind_speed_ms": 8.705,
+      "wind_direction_from_deg": 326.17,
+      "cloud_cover_pct": 90.6,
+      "rain_rate_mm_h": 0.0,
+      "rain_mm_interval": 0.0,
+      "air_temperature_c": 13.5,
+      "sea_surface_skin_temperature_c": 14.4,
+      "water_temperature_c": 14.4,
+      "breaking_hs_m": 3.01,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 5.51,
+      "wave_power_kw_m": 40.23,
+      "wind_sector": "Onshore",
+      "wind_deviation_deg": 13.83,
+      "wind_limit_kt": 12.61,
+      "wind_glassy_limit_kt": 3.31,
+      "wind_blown_limit_kt": 25.46,
+      "wind_speed_kt": 16.92,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
       "weather_icon": "\u2601\ufe0f",
@@ -3898,14 +3830,14 @@
         "h2125": null,
         "h2530": null
       },
-      "tide_m": -0.779
+      "tide_m": 0.75
     },
     {
-      "time_utc": "2026-12-23T00:00:00Z",
-      "lead_hours": 180,
-      "hs_m": 3.7,
-      "tp_s": 10.46,
-      "wave_direction_from_deg": 325.19,
+      "time_utc": "2026-12-23T06:00:00Z",
+      "lead_hours": 174,
+      "hs_m": 2.92,
+      "tp_s": 12.24,
+      "wave_direction_from_deg": 311.39,
       "spectral_band_hs_m": {
         "h1012": null,
         "h1214": null,
@@ -3916,45 +3848,45 @@
       },
       "wave_components": {
         "primary_swell": {
-          "hs_m": 3.33,
-          "mean_period_s": 9.04,
-          "direction_from_deg": 325.83
+          "hs_m": 2.54,
+          "mean_period_s": 9.59,
+          "direction_from_deg": 319.34
         },
         "secondary_swell": {
-          "hs_m": 1.02,
-          "mean_period_s": 17.61,
-          "direction_from_deg": 319.96
+          "hs_m": 0.06,
+          "mean_period_s": 7.52,
+          "direction_from_deg": 252.82
         },
         "wind_sea": {
-          "hs_m": 1.25,
-          "mean_period_s": 4.36,
-          "direction_from_deg": 324.53
+          "hs_m": 1.43,
+          "mean_period_s": 4.57,
+          "direction_from_deg": 286.04
         }
       },
-      "wind_speed_ms": 6.66,
-      "wind_direction_from_deg": 332.48,
+      "wind_speed_ms": 8.381,
+      "wind_direction_from_deg": 325.55,
       "cloud_cover_pct": 100.0,
-      "rain_rate_mm_h": 2.005,
-      "rain_mm_interval": 12.03,
-      "air_temperature_c": 14.2,
+      "rain_rate_mm_h": 0.728,
+      "rain_mm_interval": 4.37,
+      "air_temperature_c": 12.8,
       "sea_surface_skin_temperature_c": 14.5,
       "water_temperature_c": 14.5,
-      "breaking_hs_m": 3.57,
+      "breaking_hs_m": 2.87,
       "surf_height_class": "Double overhead",
       "wave_exposed": true,
-      "wave_energy_kj_m2": 8.6,
-      "wave_power_kw_m": 63.23,
+      "wave_energy_kj_m2": 5.36,
+      "wave_power_kw_m": 46.08,
       "wind_sector": "Onshore",
-      "wind_deviation_deg": 7.52,
-      "wind_limit_kt": 12.33,
-      "wind_glassy_limit_kt": 3.17,
-      "wind_blown_limit_kt": 25.25,
-      "wind_speed_kt": 12.95,
+      "wind_deviation_deg": 14.45,
+      "wind_limit_kt": 12.64,
+      "wind_glassy_limit_kt": 3.32,
+      "wind_blown_limit_kt": 25.48,
+      "wind_speed_kt": 16.29,
       "wind_quality": "Quite messy",
       "wind_acceptable": false,
-      "weather_icon": "\ud83c\udf27\ufe0f",
-      "weather_label": "Rain",
-      "weather_code": "rain",
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
       "surf_quality": "Quite messy",
       "surf_suitable": false,
       "surf_label": "Double overhead \u00b7 Quite messy",
@@ -3966,7 +3898,75 @@
         "h2125": null,
         "h2530": null
       },
-      "tide_m": 0.75
+      "tide_m": -0.487
+    },
+    {
+      "time_utc": "2026-12-23T12:00:00Z",
+      "lead_hours": 180,
+      "hs_m": 2.75,
+      "tp_s": 11.66,
+      "wave_direction_from_deg": 311.09,
+      "spectral_band_hs_m": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "wave_components": {
+        "primary_swell": {
+          "hs_m": 2.29,
+          "mean_period_s": 9.76,
+          "direction_from_deg": 319.06
+        },
+        "secondary_swell": {
+          "hs_m": 0.13,
+          "mean_period_s": 7.52,
+          "direction_from_deg": 263.22
+        },
+        "wind_sea": {
+          "hs_m": 1.51,
+          "mean_period_s": 4.71,
+          "direction_from_deg": 292.66
+        }
+      },
+      "wind_speed_ms": 2.323,
+      "wind_direction_from_deg": 47.18,
+      "cloud_cover_pct": 100.0,
+      "rain_rate_mm_h": 0.316,
+      "rain_mm_interval": 1.9,
+      "air_temperature_c": 12.9,
+      "sea_surface_skin_temperature_c": 14.4,
+      "water_temperature_c": 14.4,
+      "breaking_hs_m": 2.65,
+      "surf_height_class": "Double overhead",
+      "wave_exposed": true,
+      "wave_energy_kj_m2": 4.75,
+      "wave_power_kw_m": 38.93,
+      "wind_sector": "Side-onshore",
+      "wind_deviation_deg": 67.18,
+      "wind_limit_kt": 14.99,
+      "wind_glassy_limit_kt": 4.49,
+      "wind_blown_limit_kt": 27.24,
+      "wind_speed_kt": 4.52,
+      "wind_quality": "With texture",
+      "wind_acceptable": true,
+      "weather_icon": "\ud83c\udf26\ufe0f",
+      "weather_label": "Light rain",
+      "weather_code": "light_rain",
+      "surf_quality": "With texture",
+      "surf_suitable": true,
+      "surf_label": "Double overhead \u00b7 With texture",
+      "spectral_band_energy_kj_m2": {
+        "h1012": null,
+        "h1214": null,
+        "h1417": null,
+        "h1721": null,
+        "h2125": null,
+        "h2530": null
+      },
+      "tide_m": 0.294
     }
   ],
   "wave_source_metadata": {
@@ -4010,7 +4010,7 @@
   },
   "meteorology_metadata": {
     "source": "ECMWF IFS Open Data 0.1 degree",
-    "cycle_utc": "2026-12-15T12:00:00Z"
+    "cycle_utc": "2026-12-16T00:00:00Z"
   },
   "surf_model": {
     "coast_facing_from_deg": 340.0,
@@ -4091,294 +4091,6 @@
     "constituents": 22,
     "sampling_minutes": 10,
     "series": [
-      {
-        "time_utc": "2026-12-15T00:00:00Z",
-        "level_m": -0.965
-      },
-      {
-        "time_utc": "2026-12-15T00:10:00Z",
-        "level_m": -0.995
-      },
-      {
-        "time_utc": "2026-12-15T00:20:00Z",
-        "level_m": -1.018
-      },
-      {
-        "time_utc": "2026-12-15T00:30:00Z",
-        "level_m": -1.033
-      },
-      {
-        "time_utc": "2026-12-15T00:40:00Z",
-        "level_m": -1.039
-      },
-      {
-        "time_utc": "2026-12-15T00:50:00Z",
-        "level_m": -1.037
-      },
-      {
-        "time_utc": "2026-12-15T01:00:00Z",
-        "level_m": -1.028
-      },
-      {
-        "time_utc": "2026-12-15T01:10:00Z",
-        "level_m": -1.01
-      },
-      {
-        "time_utc": "2026-12-15T01:20:00Z",
-        "level_m": -0.984
-      },
-      {
-        "time_utc": "2026-12-15T01:30:00Z",
-        "level_m": -0.95
-      },
-      {
-        "time_utc": "2026-12-15T01:40:00Z",
-        "level_m": -0.909
-      },
-      {
-        "time_utc": "2026-12-15T01:50:00Z",
-        "level_m": -0.861
-      },
-      {
-        "time_utc": "2026-12-15T02:00:00Z",
-        "level_m": -0.806
-      },
-      {
-        "time_utc": "2026-12-15T02:10:00Z",
-        "level_m": -0.745
-      },
-      {
-        "time_utc": "2026-12-15T02:20:00Z",
-        "level_m": -0.677
-      },
-      {
-        "time_utc": "2026-12-15T02:30:00Z",
-        "level_m": -0.605
-      },
-      {
-        "time_utc": "2026-12-15T02:40:00Z",
-        "level_m": -0.528
-      },
-      {
-        "time_utc": "2026-12-15T02:50:00Z",
-        "level_m": -0.446
-      },
-      {
-        "time_utc": "2026-12-15T03:00:00Z",
-        "level_m": -0.361
-      },
-      {
-        "time_utc": "2026-12-15T03:10:00Z",
-        "level_m": -0.274
-      },
-      {
-        "time_utc": "2026-12-15T03:20:00Z",
-        "level_m": -0.184
-      },
-      {
-        "time_utc": "2026-12-15T03:30:00Z",
-        "level_m": -0.092
-      },
-      {
-        "time_utc": "2026-12-15T03:40:00Z",
-        "level_m": 0.0
-      },
-      {
-        "time_utc": "2026-12-15T03:50:00Z",
-        "level_m": 0.092
-      },
-      {
-        "time_utc": "2026-12-15T04:00:00Z",
-        "level_m": 0.184
-      },
-      {
-        "time_utc": "2026-12-15T04:10:00Z",
-        "level_m": 0.275
-      },
-      {
-        "time_utc": "2026-12-15T04:20:00Z",
-        "level_m": 0.364
-      },
-      {
-        "time_utc": "2026-12-15T04:30:00Z",
-        "level_m": 0.451
-      },
-      {
-        "time_utc": "2026-12-15T04:40:00Z",
-        "level_m": 0.535
-      },
-      {
-        "time_utc": "2026-12-15T04:50:00Z",
-        "level_m": 0.615
-      },
-      {
-        "time_utc": "2026-12-15T05:00:00Z",
-        "level_m": 0.692
-      },
-      {
-        "time_utc": "2026-12-15T05:10:00Z",
-        "level_m": 0.764
-      },
-      {
-        "time_utc": "2026-12-15T05:20:00Z",
-        "level_m": 0.831
-      },
-      {
-        "time_utc": "2026-12-15T05:30:00Z",
-        "level_m": 0.893
-      },
-      {
-        "time_utc": "2026-12-15T05:40:00Z",
-        "level_m": 0.949
-      },
-      {
-        "time_utc": "2026-12-15T05:50:00Z",
-        "level_m": 0.999
-      },
-      {
-        "time_utc": "2026-12-15T06:00:00Z",
-        "level_m": 1.043
-      },
-      {
-        "time_utc": "2026-12-15T06:10:00Z",
-        "level_m": 1.08
-      },
-      {
-        "time_utc": "2026-12-15T06:20:00Z",
-        "level_m": 1.111
-      },
-      {
-        "time_utc": "2026-12-15T06:30:00Z",
-        "level_m": 1.134
-      },
-      {
-        "time_utc": "2026-12-15T06:40:00Z",
-        "level_m": 1.151
-      },
-      {
-        "time_utc": "2026-12-15T06:50:00Z",
-        "level_m": 1.161
-      },
-      {
-        "time_utc": "2026-12-15T07:00:00Z",
-        "level_m": 1.163
-      },
-      {
-        "time_utc": "2026-12-15T07:10:00Z",
-        "level_m": 1.158
-      },
-      {
-        "time_utc": "2026-12-15T07:20:00Z",
-        "level_m": 1.146
-      },
-      {
-        "time_utc": "2026-12-15T07:30:00Z",
-        "level_m": 1.127
-      },
-      {
-        "time_utc": "2026-12-15T07:40:00Z",
-        "level_m": 1.101
-      },
-      {
-        "time_utc": "2026-12-15T07:50:00Z",
-        "level_m": 1.068
-      },
-      {
-        "time_utc": "2026-12-15T08:00:00Z",
-        "level_m": 1.029
-      },
-      {
-        "time_utc": "2026-12-15T08:10:00Z",
-        "level_m": 0.983
-      },
-      {
-        "time_utc": "2026-12-15T08:20:00Z",
-        "level_m": 0.93
-      },
-      {
-        "time_utc": "2026-12-15T08:30:00Z",
-        "level_m": 0.872
-      },
-      {
-        "time_utc": "2026-12-15T08:40:00Z",
-        "level_m": 0.808
-      },
-      {
-        "time_utc": "2026-12-15T08:50:00Z",
-        "level_m": 0.739
-      },
-      {
-        "time_utc": "2026-12-15T09:00:00Z",
-        "level_m": 0.666
-      },
-      {
-        "time_utc": "2026-12-15T09:10:00Z",
-        "level_m": 0.588
-      },
-      {
-        "time_utc": "2026-12-15T09:20:00Z",
-        "level_m": 0.506
-      },
-      {
-        "time_utc": "2026-12-15T09:30:00Z",
-        "level_m": 0.42
-      },
-      {
-        "time_utc": "2026-12-15T09:40:00Z",
-        "level_m": 0.332
-      },
-      {
-        "time_utc": "2026-12-15T09:50:00Z",
-        "level_m": 0.242
-      },
-      {
-        "time_utc": "2026-12-15T10:00:00Z",
-        "level_m": 0.15
-      },
-      {
-        "time_utc": "2026-12-15T10:10:00Z",
-        "level_m": 0.058
-      },
-      {
-        "time_utc": "2026-12-15T10:20:00Z",
-        "level_m": -0.036
-      },
-      {
-        "time_utc": "2026-12-15T10:30:00Z",
-        "level_m": -0.128
-      },
-      {
-        "time_utc": "2026-12-15T10:40:00Z",
-        "level_m": -0.22
-      },
-      {
-        "time_utc": "2026-12-15T10:50:00Z",
-        "level_m": -0.311
-      },
-      {
-        "time_utc": "2026-12-15T11:00:00Z",
-        "level_m": -0.398
-      },
-      {
-        "time_utc": "2026-12-15T11:10:00Z",
-        "level_m": -0.483
-      },
-      {
-        "time_utc": "2026-12-15T11:20:00Z",
-        "level_m": -0.565
-      },
-      {
-        "time_utc": "2026-12-15T11:30:00Z",
-        "level_m": -0.642
-      },
-      {
-        "time_utc": "2026-12-15T11:40:00Z",
-        "level_m": -0.714
-      },
-      {
-        "time_utc": "2026-12-15T11:50:00Z",
-        "level_m": -0.782
-      },
       {
         "time_utc": "2026-12-15T12:00:00Z",
         "level_m": -0.843
@@ -8990,19 +8702,297 @@
       {
         "time_utc": "2026-12-23T12:00:00Z",
         "level_m": 0.294
+      },
+      {
+        "time_utc": "2026-12-23T12:10:00Z",
+        "level_m": 0.429
+      },
+      {
+        "time_utc": "2026-12-23T12:20:00Z",
+        "level_m": 0.561
+      },
+      {
+        "time_utc": "2026-12-23T12:30:00Z",
+        "level_m": 0.688
+      },
+      {
+        "time_utc": "2026-12-23T12:40:00Z",
+        "level_m": 0.81
+      },
+      {
+        "time_utc": "2026-12-23T12:50:00Z",
+        "level_m": 0.927
+      },
+      {
+        "time_utc": "2026-12-23T13:00:00Z",
+        "level_m": 1.037
+      },
+      {
+        "time_utc": "2026-12-23T13:10:00Z",
+        "level_m": 1.14
+      },
+      {
+        "time_utc": "2026-12-23T13:20:00Z",
+        "level_m": 1.235
+      },
+      {
+        "time_utc": "2026-12-23T13:30:00Z",
+        "level_m": 1.321
+      },
+      {
+        "time_utc": "2026-12-23T13:40:00Z",
+        "level_m": 1.399
+      },
+      {
+        "time_utc": "2026-12-23T13:50:00Z",
+        "level_m": 1.467
+      },
+      {
+        "time_utc": "2026-12-23T14:00:00Z",
+        "level_m": 1.525
+      },
+      {
+        "time_utc": "2026-12-23T14:10:00Z",
+        "level_m": 1.572
+      },
+      {
+        "time_utc": "2026-12-23T14:20:00Z",
+        "level_m": 1.609
+      },
+      {
+        "time_utc": "2026-12-23T14:30:00Z",
+        "level_m": 1.635
+      },
+      {
+        "time_utc": "2026-12-23T14:40:00Z",
+        "level_m": 1.649
+      },
+      {
+        "time_utc": "2026-12-23T14:50:00Z",
+        "level_m": 1.652
+      },
+      {
+        "time_utc": "2026-12-23T15:00:00Z",
+        "level_m": 1.644
+      },
+      {
+        "time_utc": "2026-12-23T15:10:00Z",
+        "level_m": 1.624
+      },
+      {
+        "time_utc": "2026-12-23T15:20:00Z",
+        "level_m": 1.592
+      },
+      {
+        "time_utc": "2026-12-23T15:30:00Z",
+        "level_m": 1.549
+      },
+      {
+        "time_utc": "2026-12-23T15:40:00Z",
+        "level_m": 1.494
+      },
+      {
+        "time_utc": "2026-12-23T15:50:00Z",
+        "level_m": 1.429
+      },
+      {
+        "time_utc": "2026-12-23T16:00:00Z",
+        "level_m": 1.353
+      },
+      {
+        "time_utc": "2026-12-23T16:10:00Z",
+        "level_m": 1.267
+      },
+      {
+        "time_utc": "2026-12-23T16:20:00Z",
+        "level_m": 1.172
+      },
+      {
+        "time_utc": "2026-12-23T16:30:00Z",
+        "level_m": 1.067
+      },
+      {
+        "time_utc": "2026-12-23T16:40:00Z",
+        "level_m": 0.954
+      },
+      {
+        "time_utc": "2026-12-23T16:50:00Z",
+        "level_m": 0.833
+      },
+      {
+        "time_utc": "2026-12-23T17:00:00Z",
+        "level_m": 0.706
+      },
+      {
+        "time_utc": "2026-12-23T17:10:00Z",
+        "level_m": 0.573
+      },
+      {
+        "time_utc": "2026-12-23T17:20:00Z",
+        "level_m": 0.435
+      },
+      {
+        "time_utc": "2026-12-23T17:30:00Z",
+        "level_m": 0.293
+      },
+      {
+        "time_utc": "2026-12-23T17:40:00Z",
+        "level_m": 0.149
+      },
+      {
+        "time_utc": "2026-12-23T17:50:00Z",
+        "level_m": 0.002
+      },
+      {
+        "time_utc": "2026-12-23T18:00:00Z",
+        "level_m": -0.145
+      },
+      {
+        "time_utc": "2026-12-23T18:10:00Z",
+        "level_m": -0.291
+      },
+      {
+        "time_utc": "2026-12-23T18:20:00Z",
+        "level_m": -0.436
+      },
+      {
+        "time_utc": "2026-12-23T18:30:00Z",
+        "level_m": -0.578
+      },
+      {
+        "time_utc": "2026-12-23T18:40:00Z",
+        "level_m": -0.715
+      },
+      {
+        "time_utc": "2026-12-23T18:50:00Z",
+        "level_m": -0.848
+      },
+      {
+        "time_utc": "2026-12-23T19:00:00Z",
+        "level_m": -0.974
+      },
+      {
+        "time_utc": "2026-12-23T19:10:00Z",
+        "level_m": -1.094
+      },
+      {
+        "time_utc": "2026-12-23T19:20:00Z",
+        "level_m": -1.205
+      },
+      {
+        "time_utc": "2026-12-23T19:30:00Z",
+        "level_m": -1.306
+      },
+      {
+        "time_utc": "2026-12-23T19:40:00Z",
+        "level_m": -1.398
+      },
+      {
+        "time_utc": "2026-12-23T19:50:00Z",
+        "level_m": -1.479
+      },
+      {
+        "time_utc": "2026-12-23T20:00:00Z",
+        "level_m": -1.549
+      },
+      {
+        "time_utc": "2026-12-23T20:10:00Z",
+        "level_m": -1.606
+      },
+      {
+        "time_utc": "2026-12-23T20:20:00Z",
+        "level_m": -1.652
+      },
+      {
+        "time_utc": "2026-12-23T20:30:00Z",
+        "level_m": -1.684
+      },
+      {
+        "time_utc": "2026-12-23T20:40:00Z",
+        "level_m": -1.703
+      },
+      {
+        "time_utc": "2026-12-23T20:50:00Z",
+        "level_m": -1.71
+      },
+      {
+        "time_utc": "2026-12-23T21:00:00Z",
+        "level_m": -1.703
+      },
+      {
+        "time_utc": "2026-12-23T21:10:00Z",
+        "level_m": -1.683
+      },
+      {
+        "time_utc": "2026-12-23T21:20:00Z",
+        "level_m": -1.65
+      },
+      {
+        "time_utc": "2026-12-23T21:30:00Z",
+        "level_m": -1.604
+      },
+      {
+        "time_utc": "2026-12-23T21:40:00Z",
+        "level_m": -1.546
+      },
+      {
+        "time_utc": "2026-12-23T21:50:00Z",
+        "level_m": -1.477
+      },
+      {
+        "time_utc": "2026-12-23T22:00:00Z",
+        "level_m": -1.396
+      },
+      {
+        "time_utc": "2026-12-23T22:10:00Z",
+        "level_m": -1.305
+      },
+      {
+        "time_utc": "2026-12-23T22:20:00Z",
+        "level_m": -1.204
+      },
+      {
+        "time_utc": "2026-12-23T22:30:00Z",
+        "level_m": -1.094
+      },
+      {
+        "time_utc": "2026-12-23T22:40:00Z",
+        "level_m": -0.976
+      },
+      {
+        "time_utc": "2026-12-23T22:50:00Z",
+        "level_m": -0.851
+      },
+      {
+        "time_utc": "2026-12-23T23:00:00Z",
+        "level_m": -0.719
+      },
+      {
+        "time_utc": "2026-12-23T23:10:00Z",
+        "level_m": -0.582
+      },
+      {
+        "time_utc": "2026-12-23T23:20:00Z",
+        "level_m": -0.441
+      },
+      {
+        "time_utc": "2026-12-23T23:30:00Z",
+        "level_m": -0.297
+      },
+      {
+        "time_utc": "2026-12-23T23:40:00Z",
+        "level_m": -0.15
+      },
+      {
+        "time_utc": "2026-12-23T23:50:00Z",
+        "level_m": -0.001
+      },
+      {
+        "time_utc": "2026-12-24T00:00:00Z",
+        "level_m": 0.147
       }
     ],
     "extrema": [
-      {
-        "time_utc": "2026-12-15T00:43:00Z",
-        "type": "low",
-        "level_m": -1.039
-      },
-      {
-        "time_utc": "2026-12-15T06:58:20Z",
-        "type": "high",
-        "level_m": 1.163
-      },
       {
         "time_utc": "2026-12-15T13:18:22Z",
         "type": "low",
@@ -9157,6 +9147,16 @@
         "time_utc": "2026-12-23T08:30:00Z",
         "type": "low",
         "level_m": -1.735
+      },
+      {
+        "time_utc": "2026-12-23T14:47:33Z",
+        "type": "high",
+        "level_m": 1.653
+      },
+      {
+        "time_utc": "2026-12-23T20:49:43Z",
+        "type": "low",
+        "level_m": -1.71
       }
     ]
   }
