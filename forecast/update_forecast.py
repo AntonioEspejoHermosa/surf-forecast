@@ -50,8 +50,7 @@ def validate(data, *, now=None, fresh=True):
     if data["wave_component_metadata"]["retrieval_source"] != "copernicus":
         raise ValueError("Expected real Copernicus wave partitions")
     rows = data["forecast"]
-    hours = list(range(0, min(downloader.END_HOUR, 144) + 1, 3))
-    hours += list(range(150, downloader.END_HOUR + 1, 6))
+    hours = list(range(0, downloader.END_HOUR + 1, 3))
     if len(rows) != len(hours):
         raise ValueError(f"Expected {len(hours)} forecast times, received {len(rows)}")
     times = [utc(row["time_utc"]) for row in rows]

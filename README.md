@@ -8,6 +8,8 @@ Waves and the two swell partitions plus wind sea come from **Copernicus Marine I
 
 Beach Hs is calculated from the **primary swell only**, using its supplied height, mean period and FROM direction. Secondary swell and wind sea remain visible in the compasses but do not contribute to Beach Hs. Component periods are displayed as supplied by the model, without a mean-to-peak multiplier; the main Period row retains the supplied total-wave peak period.
 
+The output uses a consistent **3-hour interval**. Native six-hour intervals beyond day six are filled at their midpoint, with interpolated times marked by an asterisk in the display and identified in the JSON. Scalars use linear interpolation, wave directions use the shortest arc across north, and wind uses vector interpolation. Beach Hs and conditions are recalculated from those inputs. Native forecast values are retained, and tides keep their separate 10-minute prediction series. Interpolation follows partition labels rather than tracking individual swell systems.
+
 ## Automatic updates
 
 The workflow is `.github/workflows/update-forecast.yml`. It downloads into a temporary folder, checks forecast freshness, partitions, location and tides, commits only `ecmwf_surf_forecast.json`, then deploys the website. A failed download leaves the last published forecast online. Check the cycle date displayed on the forecast.

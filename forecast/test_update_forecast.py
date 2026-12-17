@@ -15,7 +15,7 @@ class PublicationTests(unittest.TestCase):
     def setUp(self):
         self.cycle = datetime(2026, 12, 12, tzinfo=timezone.utc)
         stamp = lambda value: value.isoformat().replace("+00:00", "Z")
-        hours = list(range(0, 145, 3)) + list(range(150, 181, 6))
+        hours = list(range(0, 181, 3))
         point = {"latitude": update.downloader.LAT, "longitude": update.downloader.LON}
         self.data = {
             "cycle_utc": stamp(self.cycle), "requested_point": point,
@@ -39,7 +39,7 @@ class PublicationTests(unittest.TestCase):
         return update.validate(self.data, now=self.cycle + timedelta(hours=5))
 
     def test_complete_forecast(self):
-        self.assertIn("55 forecast times", self.check())
+        self.assertIn("61 forecast times", self.check())
 
     def test_stale_cycle_rejected(self):
         with self.assertRaisesRegex(ValueError, "stale"):

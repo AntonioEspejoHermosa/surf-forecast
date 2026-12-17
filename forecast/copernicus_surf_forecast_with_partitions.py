@@ -548,6 +548,100 @@ def _utc_string(d):
     return d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def interpolate_three_hourly(result):
+    """Fill native six-hour gaps; retain all supplied values at native times.
+
+    Interpolate raw parameters, then let main recalculate surf/weather metrics
+    and tides. Missing partitions stay missing; a partition growing from calm
+    uses the available endpoint period/direction without a period conversion.
+    """
+    def scalar(a, b):
+        a, b = number(a), number(b)
+        return round((a + b) / 2, 4) if a is not None and b is not None else None
+
+    def direction(a, b):
+        a, b = number(a), number(b)
+        if a is None or b is None:
+            return None
+        delta = (b - a + 180) % 360 - 180
+        # Opposing directions have no unique shortest-path midpoint.
+        return None if abs(delta) == 180 else round((a + delta / 2) % 360, 4) % 360
+
+    def component(a, b):
+        a, b = a or {}, b or {}
+        ah, bh = number(a.get("hs_m")), number(b.get("hs_m"))
+        if ah == 0 and bh == 0:
+            return {"hs_m": 0.0, "mean_period_s": None, "direction_from_deg": None}
+        period = scalar(a.get("mean_period_s"), b.get("mean_period_s"))
+        bearing = direction(a.get("direction_from_deg"), b.get("direction_from_deg"))
+        if ah == 0 and bh is not None and bh > 0:
+            period, bearing = number(b.get("mean_period_s")), number(b.get("direction_from_deg"))
+        elif bh == 0 and ah is not None and ah > 0:
+            period, bearing = number(a.get("mean_period_s")), number(a.get("direction_from_deg"))
+        return {"hs_m": scalar(ah, bh), "mean_period_s": period, "direction_from_deg": bearing}
+
+    def wind_vector(row):
+        speed, bearing = number(row.get("wind_speed_ms")), number(row.get("wind_direction_from_deg"))
+        if speed is None:
+            return None
+        if speed < .05:
+            return 0.0, 0.0
+        if bearing is None:
+            return None
+        angle = math.radians(bearing)
+        return -speed * math.sin(angle), -speed * math.cos(angle)
+
+    rows = result["forecast"]
+    times = [_utc_datetime(row["time_utc"]) for row in rows]
+    expanded = []
+    raw_scalars = ("hs_m", "tp_s", "cloud_cover_pct", "rain_rate_mm_h",
+                   "air_temperature_c", "sea_surface_skin_temperature_c", "water_temperature_c")
+    for index, row in enumerate(rows):
+        expanded.append(row)
+        if index + 1 == len(rows):
+            break
+        other = rows[index + 1]
+        gap = (times[index + 1] - times[index]).total_seconds() / 3600
+        if gap == 3:
+            continue
+        if gap != 6:
+            raise ValueError(f"Expected a native 3h/6h forecast interval, got {gap:g}h")
+        timestamp = times[index] + timedelta(hours=3)
+        sample = {key: scalar(row.get(key), other.get(key)) for key in raw_scalars}
+        sample.update({
+            "time_utc": _utc_string(timestamp),
+            "lead_hours": (timestamp - _utc_datetime(result["cycle_utc"])).total_seconds() / 3600,
+            "wave_direction_from_deg": direction(row.get("wave_direction_from_deg"), other.get("wave_direction_from_deg")),
+            "spectral_band_hs_m": {key: scalar((row.get("spectral_band_hs_m") or {}).get(key),
+                                               (other.get("spectral_band_hs_m") or {}).get(key)) for key in SPECTRAL_BANDS},
+            "wave_components": {key: component((row.get("wave_components") or {}).get(key),
+                                                 (other.get("wave_components") or {}).get(key)) for key in WAVE_COMPONENTS},
+            "interpolated": True,
+            "interpolated_from_utc": [row["time_utc"], other["time_utc"]],
+            # Avoid inventing an accumulation from a coarse instantaneous rate.
+            "rain_mm_interval": None,
+        })
+        av, bv = wind_vector(row), wind_vector(other)
+        if av is None or bv is None:
+            sample["wind_speed_ms"] = sample["wind_direction_from_deg"] = None
+        else:
+            u, v = (av[0] + bv[0]) / 2, (av[1] + bv[1]) / 2
+            speed = math.hypot(u, v)
+            sample["wind_speed_ms"] = round(speed, 4)
+            sample["wind_direction_from_deg"] = round((180 + math.degrees(math.atan2(u, v))) % 360, 4) % 360 if speed >= .05 else None
+        expanded.append(sample)
+    result["forecast"] = expanded
+    result["temporal_metadata"] = {
+        "output_interval_hours": 3,
+        "native_records": sum(not row.get("interpolated", False) for row in expanded),
+        "interpolated_records": sum(bool(row.get("interpolated", False)) for row in expanded),
+        "method": "Six-hour intervals filled at their midpoint: linear scalars, shortest-arc wave directions, vector wind; no extrapolation",
+        "derived_values": "Beach Hs and condition categories recalculated from interpolated inputs; tides predicted separately",
+        "partition_caution": "Interpolation follows the named partitions; it does not track individual swell systems across partition changes",
+    }
+    return result
+
+
 def _validate_harmonics(harmonics):
     if not isinstance(harmonics, dict):
         raise ValueError("TPXO_HARMONICS is not configured. Run --extract-tpxo first.")
@@ -1321,6 +1415,7 @@ def main():
         raise ValueError("--legacy-mwd-is-to is only for --from-json input")
     if args.refresh_waves:
         _refresh_copernicus_waves(result, args.copernicus_credentials_file)
+    interpolate_three_hourly(result)
     result["forecast"] = [add_surf_metrics(row) for row in result["forecast"]]
     add_spectral_components(result)
     add_wave_components(result)
